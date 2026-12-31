@@ -1,0 +1,15 @@
+grup,deney,ton_fark,ton_se,ton_haric2024,ton_iyi,ton_n,mevcut_fark,mevcut_se,mevcut_haric2024,mevcut_iyi,mevcut_n
+Düzeltme,"Eğitim penceresi düzeltmesi, 1 Ekim (Y−1)",0.01357,0.00813,0.01752,4,14,0.01585,0.00926,0.02007,6,14
+Düzeltme,"Eğitim penceresi düzeltmesi, 1 Kasım (Y−1)",0.01068,0.00676,0.01391,5,14,0.0139,0.00924,0.01733,5,14
+Düzeltme,"Eğitim penceresi düzeltmesi, 1 Mart",0.01249,0.01078,0.01774,6,14,0.01436,0.01191,0.01966,7,14
+Model,"H1 yıl özelliği çıkarıldı, 1 Haziran",0.00025,0.00202,0.0011,8,14,-0.00064,0.00142,0.00025,8,14
+Model,"H1 yıl özelliği çıkarıldı, 1 Kasım (Y−1)",0.00065,0.00235,0.0002,6,14,-0.00098,0.00159,-0.00135,8,14
+Model,"H4 komşu birim gecikmeleri, 1 Haziran",-0.00056,0.00253,-0.00011,6,14,0.00036,0.00191,0.00092,5,14
+Model,"H4 komşu birim gecikmeleri, 1 Kasım (Y−1)",-0.00012,0.0015,0.00039,7,14,-0.00078,0.00128,-0.00034,7,14
+Model,"H7 ağaç sayısı ağırlığı, 1 Haziran",0.00148,0.00502,0.00207,8,14,0.00217,0.0065,0.00252,6,14
+Model,"H7 ağaç sayısı ağırlığı, 1 Kasım (Y−1)",0.00028,0.00757,0.00486,7,14,0.00415,0.00692,0.009,5,14
+Model,"LightGBM (ayarsız), 1 Haziran",0.01738,0.0112,0.01673,4,14,0.02235,0.00788,0.02205,2,14
+Model,"LightGBM (ayarsız), 1 Kasım (Y−1)",0.01121,0.00718,0.013,6,14,0.01307,0.00582,0.01588,4,14
+Ölçüt / kalibrasyon,"H6 tahminler ×1,10, 1 Haziran",0.02039,0.0116,0.02506,5,14,-0.00933,0.00817,-0.00694,9,14
+Ölçüt / kalibrasyon,"TÜİK 1. tahmin kalibrasyonu, 1 Haziran",0.00854,0.02228,0.02495,4,14,-0.02198,0.01704,-0.00664,8,14
+Ölçüt / kalibrasyon,"TÜİK 2. tahmin kalibrasyonu, 1 Kasım",-0.05475,0.02462,-0.03881,11,14,-0.04931,0.02626,-0.02868,9,14

@@ -1,0 +1,187 @@
+[
+  {
+    "kontrol": "SQLite bütünlüğü",
+    "gecti": true,
+    "aciklama": "Veritabanı yapısı sağlam."
+  },
+  {
+    "kontrol": "Tekil birim/yıl",
+    "gecti": true,
+    "aciklama": "123 birim × 24 yıl = 2.952 hedef/gelecek satırı."
+  },
+  {
+    "kontrol": "Tekil birim/yıl/tahmin tarihi",
+    "gecti": true,
+    "aciklama": "8.856 özellik satırı; birleşmede çoğalma yok."
+  },
+  {
+    "kontrol": "Gerçek hedef sayısı",
+    "gecti": true,
+    "aciklama": "2.698 gözlenen hedef; eksik sekiz yıl ve gelecek 246 satır ayrı."
+  },
+  {
+    "kontrol": "Gelecek hedefler boş",
+    "gecti": true,
+    "aciklama": "Gelecek için üretim/ağaç/verim uydurulmadı."
+  },
+  {
+    "kontrol": "Üretim kaynağıyla bire bir",
+    "gecti": true,
+    "aciklama": "Tüm mevcut hedefler kaynak toplam satırıyla aynı; türler iki kez sayılmadı."
+  },
+  {
+    "kontrol": "2 yıllık gecikme",
+    "gecti": true,
+    "aciklama": "Eksik yılda sonraki/önceki mevcut satıra atlama yok."
+  },
+  {
+    "kontrol": "3 yıllık gecikme",
+    "gecti": true,
+    "aciklama": "Eksik yılda sonraki/önceki mevcut satıra atlama yok."
+  },
+  {
+    "kontrol": "4 yıllık gecikme",
+    "gecti": true,
+    "aciklama": "Eksik yılda sonraki/önceki mevcut satıra atlama yok."
+  },
+  {
+    "kontrol": "Hedef özelliğe sızmıyor",
+    "gecti": true,
+    "aciklama": "Tahmin edilen yılın hedef/ağaç/verim değeri özellik tablosunda yok."
+  },
+  {
+    "kontrol": "Ana modelde karantina",
+    "gecti": true,
+    "aciklama": "Kapsaması/temsili doğrulanmamış kaynaklar ana özellik görünümünde yok."
+  },
+  {
+    "kontrol": "Gelecek hava gözlemi yok",
+    "gecti": true,
+    "aciklama": "Dolu her pencere veri kesim tarihinde veya daha önce bitiyor."
+  },
+  {
+    "kontrol": "Erken pencere boş",
+    "gecti": true,
+    "aciklama": "Henüz başlamamış pencere sıfır kapsama gibi sunulmadı."
+  },
+  {
+    "kontrol": "Zaman sırası cv_2016",
+    "gecti": true,
+    "aciklama": "Eğitim yılları değerlendirme yıllarından önce."
+  },
+  {
+    "kontrol": "Zaman sırası cv_2017",
+    "gecti": true,
+    "aciklama": "Eğitim yılları değerlendirme yıllarından önce."
+  },
+  {
+    "kontrol": "Zaman sırası cv_2018",
+    "gecti": true,
+    "aciklama": "Eğitim yılları değerlendirme yıllarından önce."
+  },
+  {
+    "kontrol": "Zaman sırası cv_2019",
+    "gecti": true,
+    "aciklama": "Eğitim yılları değerlendirme yıllarından önce."
+  },
+  {
+    "kontrol": "Zaman sırası cv_2020",
+    "gecti": true,
+    "aciklama": "Eğitim yılları değerlendirme yıllarından önce."
+  },
+  {
+    "kontrol": "Zaman sırası cv_2021",
+    "gecti": true,
+    "aciklama": "Eğitim yılları değerlendirme yıllarından önce."
+  },
+  {
+    "kontrol": "Zaman sırası cv_2022",
+    "gecti": true,
+    "aciklama": "Eğitim yılları değerlendirme yıllarından önce."
+  },
+  {
+    "kontrol": "Zaman sırası son_test",
+    "gecti": true,
+    "aciklama": "Eğitim yılları değerlendirme yıllarından önce."
+  },
+  {
+    "kontrol": "Son test eğitimden ayrı",
+    "gecti": true,
+    "aciklama": "2023–2025 hiçbir ağırlık/ayar eğitim döneminde yok."
+  },
+  {
+    "kontrol": "Normalleşme agirlik_esit",
+    "gecti": true,
+    "aciklama": "Her eğitim bölümünde ortalama ağırlık 1."
+  },
+  {
+    "kontrol": "Normalleşme agirlik_uretim_kok",
+    "gecti": true,
+    "aciklama": "Her eğitim bölümünde ortalama ağırlık 1."
+  },
+  {
+    "kontrol": "Normalleşme agirlik_il_esit",
+    "gecti": true,
+    "aciklama": "Her eğitim bölümünde ortalama ağırlık 1."
+  },
+  {
+    "kontrol": "Ağırlık geçmişi doğrulaması",
+    "gecti": true,
+    "aciklama": "2016 bölümünde yalnız 2008–2015 üretimi kullanıldı."
+  },
+  {
+    "kontrol": "Ham yağış ve artık yıl",
+    "gecti": true,
+    "aciklama": "Şubat2020:29 gün; yağış ortalaması yerine toplam kullanıldı."
+  },
+  {
+    "kontrol": "Ham sıcaklık örneği",
+    "gecti": true,
+    "aciklama": "Çine Şubat2020 ortalaması ham günlük kaynaktan doğrulandı."
+  },
+  {
+    "kontrol": "ET özel dolgu kodları",
+    "gecti": true,
+    "aciklama": "32767 dışındaki >32700 özel kodlar da sayısal ölçüm olarak kullanılmıyor."
+  },
+  {
+    "kontrol": "Uydu mekânsal karantina",
+    "gecti": true,
+    "aciklama": "Merkez piksel kalitesi iyi olsa da otomatik zeytinlik özelliği olmadı."
+  },
+  {
+    "kontrol": "Toprak şüpheli sıfırlar",
+    "gecti": true,
+    "aciklama": "Ham sıfır korunuyor; temiz aday değer boş."
+  },
+  {
+    "kontrol": "FMI eşleme tekilliği",
+    "gecti": true,
+    "aciklama": "123 birim × 38 yıl; aynı hücreyi paylaşmak satır çarpımı yaratmadı."
+  },
+  {
+    "kontrol": "Kaynak korunması data\\points\\zeytin_il17_noktalar.csv",
+    "gecti": true,
+    "aciklama": "Hazırlama sırasında kaynak dosyanın içeriği değişmedi."
+  },
+  {
+    "kontrol": "Kaynak korunması data\\il17\\olive_birim_panel_il17.csv",
+    "gecti": true,
+    "aciklama": "Hazırlama sırasında kaynak dosyanın içeriği değişmedi."
+  },
+  {
+    "kontrol": "Kaynak korunması data\\weather\\nasa_power_gunluk.csv.gz",
+    "gecti": true,
+    "aciklama": "Hazırlama sırasında kaynak dosyanın içeriği değişmedi."
+  },
+  {
+    "kontrol": "Kod/ayar sürümü",
+    "gecti": true,
+    "aciklama": "Paketin kod ve ayar kontrol kodları eşleşiyor."
+  },
+  {
+    "kontrol": "Eğitim yapılmadı",
+    "gecti": true,
+    "aciklama": "İşlem yalnız veri hazırlama ve kontrol içeriyor."
+  }
+]

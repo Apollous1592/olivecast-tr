@@ -1,0 +1,23 @@
+{
+  "surum": "1.0",
+  "ilk_hedef_yil": 2004,
+  "son_gecmis_yil": 2025,
+  "son_tahmin_yil": 2027,
+  "ilk_egitim_yil": 2008,
+  "dogrulama_yillari": [2016, 2017, 2018, 2019, 2020, 2021, 2022],
+  "son_test_yillari": [2023, 2024, 2025],
+  "tuik_gecikme_yil": 2,
+  "tuik_yayin_tarihi_dogrulandi": false,
+  "gunluk_min_kapsama": 0.95,
+  "saatlik_min_kapsama": 0.95,
+  "uydu_kalite_politikasi": "siki_merkez_piksel_deneme",
+  "uydu_toprak_rakim_ana_modele_dahil": false,
+  "polen_ana_modele_dahil": false,
+  "par_birimi_dogrulandi": false,
+  "senaryolar": {
+    "yil_basi": {"ay": 1, "gun": 1, "veri_gecikmesi_gun": 10},
+    "mayis_sonu": {"ay": 5, "gun": 31, "veri_gecikmesi_gun": 10},
+    "agustos_sonu": {"ay": 8, "gun": 31, "veri_gecikmesi_gun": 10}
+  },
+  "aciklama": "Esikler veri kalitesi icin onceden belirlenmis baslangic kurallaridir; en iyi model sonucu degildir. Yayim vintagelari yok: geriye donuk benzetim. TUİK Y-1 yayim tarihi kanitlanana kadar Y-2 ve eski hedefler kullanilir. Hava icin 10 gun tampon operasyonel garanti degildir; kaynak yayim tarihi ayrica gerekir. Model egitimi yok."
+}

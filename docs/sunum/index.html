@@ -1,0 +1,202 @@
+<title>OliveCast-TR proje özeti</title>
+<meta name="description" content="Türkiye'de 17 ilde zeytin rekoltesini hasattan bir yıl önce tahmin eden OliveCast-TR bitirme projesinin özet sayfası. Ulusal üretim grafiği, doğruluk ve hata yapısı grafikleri, denenen yöntemlerin etki çizelgesi, iklim değişikliği soğuklama senaryoları, geliştirme zaman çizelgesi ve makale taslağı içerir.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: bir danışmana sunulan araştırma özeti
+   IDEA zeytinyağı fabrikası etiketi: koyu zeytin bandı, altın yağ, sade ölçülü tablolar
+   PICTURE 1990–2026 Türkiye zeytin üretimi çubukları; var/yok salınımı ve 2026 tahmini resmî rakamlarla
+   COLOUR koyu zeytin bandı, beyaz zemin, zeytin yeşili ana seri, altın tahmin, mürdüm vurgu
+   TYPE Archivo 800 + Inter
+   LAYOUT laptop: başlık ve 4 sayı solda, grafik tam genişlik altta; telefon: başlık, grafik, sayılar */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121509);--ink:light-dark(#1a1f0e,#eef0e4);--mut:light-dark(#5b6150,#a9ae9a);--rule:light-dark(#e3e5da,#2c3220);--panel:light-dark(#f6f7f1,#1a1f10);--s1:light-dark(#5f7a1f,#3fae7f);--s2:light-dark(#c98a0b,#c08810);--s3:light-dark(#7b3f6e,#c47fb4);--gri:light-dark(#9aa08c,#6f7563)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h2{font-size:clamp(24px,3vw,34px);font-weight:800;max-width:30ch}
+h3{font-size:18px;font-weight:700}
+p{margin:.5em 0;max-width:68ch}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:#1c2210;color:#f1f2e6;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(28px,4vw,56px))}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800}
+.hero .lead{color:#c9cdb6;font-size:17px;max-width:60ch}
+.top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kpi{background:#252c17;border:1px solid #39421f;border-radius:6px;padding:12px 14px}
+.kpi b{display:block;font:800 clamp(24px,3vw,32px)/1.1 Archivo,sans-serif;color:#e8c25a;white-space:nowrap}
+.kpi span{font-size:13px;color:#c9cdb6}
+.fig{position:relative;min-height:340px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+#uretim{min-height:330px;margin-top:22px}
+.note{font-size:13px;color:var(--mut)}
+.hero .note{color:#a9ae94}
+svg text{font:13px Inter,sans-serif;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+#uretim text{stroke:#1c2210;fill:#d9dccb}
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:20px}
+.panel{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:16px}
+.leg{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mut);margin:6px 0 4px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.rows{display:grid;gap:7px;margin-top:10px}
+.r{display:grid;grid-template-columns:minmax(12em,22em) minmax(0,1fr) 4.2em;gap:10px;align-items:center;font-size:14px}
+.r .t{position:relative;height:22px;background:linear-gradient(var(--rule),var(--rule)) 50%/1px 100% no-repeat}
+.r .b{position:absolute;top:3px;height:16px;border-radius:3px}
+.r .v{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.esik{position:absolute;top:-4px;bottom:-4px;border-left:1.5px dashed var(--s3)}
+.tag{font-size:12px;padding:1px 6px;border-radius:9px;border:1px solid var(--rule);color:var(--mut);margin-left:6px;white-space:nowrap}
+.tag.ok{border-color:var(--s1);color:var(--s1)}.tag.ad{border-color:var(--s2);color:var(--s2)}
+.steps{display:grid;gap:10px;margin-top:12px}
+.step{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;align-items:center}
+.step .bar{height:30px;border-radius:0 4px 4px 0;background:var(--s1);color:#fff;font:700 14px Archivo,sans-serif;display:flex;align-items:center;justify-content:flex-end;padding-right:8px}
+.tl{display:grid;gap:0;margin-top:14px;border-left:2px solid var(--s1);margin-left:6px}
+.tl div{position:relative;padding:0 0 14px 20px}
+.tl div::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--s1)}
+.tl b{display:inline-block;min-width:6.5em;font-variant-numeric:tabular-nums}
+.paper{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:10px;margin-top:14px}
+.paper div{border-top:3px solid var(--s1);background:var(--panel);padding:10px 12px;border-radius:0 0 6px 6px}
+.paper h3{font-size:16px;margin-bottom:4px}
+.paper p{font-size:14px;margin:0;color:var(--mut)}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 8px;border-radius:4px;z-index:9}
+footer{border-top:1px solid var(--rule)}
+@media(max-width:860px){.top,.two{grid-template-columns:minmax(0,1fr)}.r{grid-template-columns:minmax(7em,11em) minmax(0,1fr) 3.8em;font-size:13px}}
+</style>
+
+<section class="band hero"><div class="wrap">
+ <div class="top">
+  <div>
+   <h1>OliveCast-TR: zeytin rekoltesini bir yıl önceden tahmin</h1>
+   <p class="lead">Türkiye üretiminin %98'ini yapan 17 ilde, 123 birim için verim ve üretim tahmini. Sistem her gün kendini güncelliyor; hasattan 13 ay önce başlıyor, Kasım'da TÜİK'in 2. tahminiyle 17 il toplam hatası %2'ye iniyor.</p>
+  </div>
+  <div class="kpis">
+   <div class="kpi"><b>4,06 Mt</b><span>2026 tahmini, 17 il (TÜİK 2. tahmin 4,30; UZZK 4,03)</span></div>
+   <div class="kpi"><b>%2</b><span>17 il toplam hatası, 1 Kasım (medyan, 2012–2025)</span></div>
+   <div class="kpi"><b>0,309</b><span>ilçe hatası (wMAPE), son 3 yıl ortalaması 0,377</span></div>
+   <div class="kpi"><b>~30</b><span>denenmiş yöntem; hepsi kayıtlı, 22 sızıntı testi</span></div>
+  </div>
+ </div>
+ <div class="fig" id="uretim" role="img" aria-label="Türkiye zeytin üretimi 1990–2025 ve 2026 tahmini"></div>
+ <p class="note">Türkiye zeytin üretimi (milyon ton), FAOSTAT ve TÜİK kesin. 2026: TÜİK 2. tahmini, UZZK beklentisi ve modelin 17 il tahmini; kesin veri 25.12.2026'da.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <h2>Model son 3 yıl ortalamasını her tahmin tarihinde geçiyor; büyük sıçrama TÜİK'in sahadan gelen tahminiyle geliyor</h2>
+ <div class="two">
+  <div class="panel">
+   <h3>İlçe hatası, tahmin tarihine göre (wMAPE, düşük = iyi)</h3>
+   <div class="leg"><span><i style="background:var(--s1)"></i>Model</span><span><i style="background:var(--gri)"></i>Son 3 yıl ortalaması</span></div>
+   <div class="fig" id="dogruluk" style="min-height:300px"></div>
+   <p class="note">Kayan pencere doğrulaması 2012–2025; her yıl yalnızca o tarihte bilinen verilerle. Haziran'dan itibaren ulusal toplam TÜİK tahminine kalibre.</p>
+  </div>
+  <div class="panel">
+   <h3>Hata nerede? Seviyeyi değil, ilçeler arası dağılımı bilmek zor</h3>
+   <div class="steps" id="adimlar"></div>
+   <p class="note">Toplam hata bilindiğinde kalan ilçe hatası (1 Haziran). İl toplamları önceden bilinseydi hata 0,205'e inerdi; bunu sağlayacak kamuya açık veri bulunamadı.</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap">
+ <h2>Denenen yöntemler: TÜİK kalibrasyonu dışında hiçbiri kabul eşiğini geçmedi</h2>
+ <p>Seçili modele göre ilçe hatasındaki değişim (yıl ortalaması wMAPE). Sola uzanan çubuk iyileşme. Kesikli çizgi önceden kaydedilen kabul eşiği (−0,005); iki model arasındaki farkın standart hatası ~0,015.</p>
+ <div class="rows" id="deneyler"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <h2>İklim maruziyeti: kış soğuğu azalıyor, risk kıyı Ege ve Akdeniz'de</h2>
+ <div class="two">
+  <div class="panel">
+   <h3>Kış soğuklaması, 17 il ortalaması (7,2 °C altı saat)</h3>
+   <div class="fig" id="soguk" style="min-height:280px"></div>
+   <p class="note">Kasım–Şubat, 123 birim, NASA POWER. Çeşit ihtiyaçları: Gemlik 410, Ayvalık 509, Memecik 520, Domat 552 saat (Gündeşli ve Küden, 2020). Kışların ~%85'i hâlâ bu eşiklerin üzerinde; verimde etki henüz görülmüyor.</p>
+  </div>
+  <div class="panel">
+   <h3>Memecik eşiği altına düşen birimlerin üretim payı</h3>
+   <div class="leg"><span><i style="background:var(--s3)"></i>Medyan</span><span><i style="background:color-mix(in srgb,var(--s3) 30%,transparent)"></i>27 modelin %10–%90 aralığı</span></div>
+   <div class="rows" id="cmip"></div>
+   <p class="note">CMIP6 (World Bank CCKP), 1995–2014'e göre delta yöntemi. Bugün %3. Risk Muğla, Antalya, İzmir ve Çanakkale'de; Aydın ve Manisa yüksek emisyon dışında güvende.</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap two" style="margin-top:0">
+ <div>
+  <h2>Geliştirme süreci</h2>
+  <div class="tl">
+   <div><b>Ekim başı</b> İlk model: XGBoost/HGB, 352 birimle eğitim, sızıntısız tahmin tarihleri, kayan pencere doğrulama.</div>
+   <div><b>13 Ekim</b> Model donduruldu, 2023–2025 son testi: 2024'te −%50. Bulgu: 2022'den beri ülke genelinde senkron var/yok yılı rejimi.</div>
+   <div><b>Ekim</b> TÜİK resmî tahmin kalibrasyonu, 2012–2025 yeniden arama, kalibrasyonlu belirsizlik aralıkları.</div>
+   <div><b>30 Ekim</b> Sızıntı testleri (bir sızıntı yakalandı), TÜİK bülten otomasyonu, SHAP açıklamaları, ilçe haritası, günlük GitHub Actions.</div>
+   <div><b>Kasım</b> Teşhis: seviye ve dağıtım hatası, il düzeyi analizi, ölçüm gücü, uydu (Landsat, Sentinel-2), kütüphane sürümleri sabitlendi.</div>
+   <div><b>Kasım sonu</b> Hata analizi, HLN-DM anlamlılık testi, Moran's I, conformal aralıklar, literatür yönteminin yeniden üretimi.</div>
+   <div><b>4 Aralık</b> Eğitim penceresi sızıntısı düzeltildi, ölçüt yanlılığı bulundu, Aralık tahmin hatası giderildi.</div>
+   <div><b>12–14 Aralık</b> Zaman serisi temel modelleri (Chronos-2, TiRex, TabPFN), soğuklama ve CMIP6 senaryoları.</div>
+   <div><b>25 Aralık</b> TÜİK 2026 kesin verisiyle bağımsız test; Random Forest ve Chronos-2 topluluklarının kararı.</div>
+  </div>
+ </div>
+ <div>
+  <h2>Makale taslağı</h2>
+  <div class="paper" id="makale"></div>
+ </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+ <p class="note">OliveCast-TR · Marmara Üniversitesi EE4x97 bitirme projesi · Kod ve yöntem belgesi: github.com/Apollous1592/olivecast-tr (docs/Yontem.md). Sayılar 14.12.2026 itibarıyla; 2026 kesin verisi henüz yayımlanmadı.</p>
+</div></footer>
+
+<script>
+{
+const uretim=[1.1,.64,.75,.55,1.4,.515,1.8,.51,1.65,.6,1.8,.6,1.8,.85,1.6,1.2,1.767,1.076,1.464,1.291,1.415,1.75,1.82,1.676,1.768,1.7,1.73,2.1,1.5,1.525,1.317,1.739,2.976,1.52,3.75,2.45];
+const tip=document.createElement('div');tip.className='tip';tip.hidden=true;document.body.appendChild(tip);
+const goster=(e,t)=>{tip.textContent=t;tip.hidden=false;tip.style.left=Math.min(e.clientX+12,innerWidth-200)+'px';tip.style.top=(e.clientY+12)+'px'};
+const gizle=()=>{tip.hidden=true};
+const bagla=(el)=>{el.querySelectorAll('[data-tip]').forEach(n=>{n.addEventListener('pointermove',e=>goster(e,n.dataset.tip));n.addEventListener('pointerleave',gizle)})};
+const fmt=x=>x.toLocaleString('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const ciz=(id,f)=>{const s=document.getElementById(id);const d=()=>{f(s,s.clientWidth,s.clientHeight);bagla(s)};const ro=new ResizeObserver(d);ro.observe(s)};
+
+ciz('uretim',(s,W,H)=>{
+ const m={l:34,r:136,t:22,b:26},n=uretim.length+1,bw=(W-m.l-m.r)/n,y=v=>H-m.b-(v/4.5)*(H-m.t-m.b);
+ let o=`<svg viewBox="0 0 ${W} ${H}"><defs><pattern id="tar" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#e0a92e" opacity=".35"/><rect width="2.5" height="6" fill="#e0a92e"/></pattern></defs>`;
+ [0,1,2,3,4].forEach(v=>{o+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="#39421f"/><text x="${m.l-8}" y="${y(v)+4}" text-anchor="end">${v}</text>`});
+ uretim.forEach((v,i)=>{const x=m.l+i*bw,yr=1990+i,son=yr>=2022;o+=`<rect x="${x+1}" y="${y(v)}" width="${Math.max(bw-2,1)}" height="${y(0)-y(v)}" rx="2" fill="${son?'#b9cf76':'#7f9440'}" data-tip="${yr}: ${fmt(v)} Mt"/>`;if(yr%5===0)o+=`<text x="${x+bw/2}" y="${H-8}" text-anchor="middle">${W<520&&yr%10?'':yr}</text>`});
+ const x6=m.l+(n-1)*bw;
+ o+=`<rect x="${x6+1}" y="${y(4.06)}" width="${Math.max(bw-2,1)}" height="${y(0)-y(4.06)}" rx="2" fill="url(#tar)" data-tip="2026 model (17 il): 4,06 Mt"/>`;
+ [[4.30,'TÜİK 2. tahmin 4,30'],[4.03,'UZZK 4,03']].forEach(([v,l])=>{o+=`<line x1="${x6-2}" x2="${x6+bw+6}" y1="${y(v)}" y2="${y(v)}" stroke="#e0a92e" stroke-width="2" data-tip="${l} Mt"/>`});
+ const yl=y(4.30);[['TÜİK 2. tahmin 4,30',0],['UZZK 4,03',17],['Model 4,06 (17 il)',34]].forEach(([l,d])=>{o+=`<text x="${x6+bw+10}" y="${yl+4+d}" style="fill:#e8c25a">${l}</text>`});
+ o+=`<text x="${m.l+(W<620?2:12)*bw}" y="${y(3.3)}">2022'den beri bol ve kıt yıllar</text><text x="${m.l+(W<620?2:12)*bw}" y="${y(3.3)+17}">ülke genelinde senkron</text>`;
+ s.innerHTML=o+'</svg>';
+});
+
+const dog=[['1 Ekim (Y−1)',.372,.391],['1 Kasım (Y−1)',.370,.391],['1 Mart',.370,.391],['1 Haziran + TÜİK 1.',.335,.377],['1 Ekim + TÜİK 1.',.333,.377],['1 Kasım + TÜİK 2.',.309,.377]];
+ciz('dogruluk',(s,W,H)=>{
+ const m={l:W<480?118:142,r:40,t:10,b:28},lo=.28,hi=.41,x=v=>m.l+(v-lo)/(hi-lo)*(W-m.l-m.r),rh=(H-m.t-m.b)/dog.length;
+ let o=`<svg viewBox="0 0 ${W} ${H}">`;
+ [.30,.34,.38].forEach(v=>{o+=`<line x1="${x(v)}" x2="${x(v)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--rule)"/><text x="${x(v)}" y="${H-8}" text-anchor="middle" fill="var(--mut)">${fmt(v)}</text>`});
+ dog.forEach(([a,v,b],i)=>{const cy=m.t+rh*(i+.5);o+=`<text x="${m.l-10}" y="${cy+4}" text-anchor="end" fill="var(--ink)">${a}</text><line x1="${x(v)}" x2="${x(b)}" y1="${cy}" y2="${cy}" stroke="var(--gri)" stroke-width="2"/><circle cx="${x(b)}" cy="${cy}" r="6" fill="var(--gri)" stroke="var(--bg)" stroke-width="2" data-tip="${a}: son 3 yıl ort. ${fmt(b)}"/><circle cx="${x(v)}" cy="${cy}" r="7" fill="var(--s1)" stroke="var(--bg)" stroke-width="2" data-tip="${a}: model ${v.toFixed(3).replace('.',',')}"/><text x="${x(v)-12}" y="${cy+4}" text-anchor="end" fill="var(--ink)">${v.toFixed(3).replace('.',',')}</text>`});
+ s.innerHTML=o+'</svg>';
+});
+
+document.getElementById('adimlar').innerHTML=[['Toplam hata',.358,'TÜİK\'siz model'],['Ulusal toplam bilinse',.313,'dağıtım hatası'],['İl toplamları bilinse',.205,'ulaşılamayan tavan']].map(([a,v,n])=>`<div class="step"><span>${a}<br><span class="note">${n}</span></span><div class="bar" style="width:${v/.36*100}%;${v<.25?'background:var(--s3)':''}" data-tip="${a}: ${String(v).replace('.',',')}">${String(v).replace('.',',')}</div></div>`).join('');
+
+const den=[['TÜİK 2. tahmin kalibrasyonu (1 Kasım)',-.049,'ok','kullanılıyor'],['TÜİK 1. tahmin kalibrasyonu (1 Haziran)',-.022,'ok','kullanılıyor'],['Model + Chronos-2 topluluğu (1 Kasım Y−1)',-.013,'ad','2026 testi'],['Model + Chronos-2, hava kovaryatı (1 Haziran)',-.008,'ad','2026 testi'],['Model + Random Forest topluluğu',-.005,'ad','2026 testi'],['Birim kişiliği özellikleri',-.002,'',''],['Uydu: Landsat zeytinlik indeksleri',.002,'',''],['Komşu birim gecikmeleri',.0004,'',''],['Hiyerarşik il modeli (Ridge)',.017,'',''],['LightGBM',.017,'',''],['Oransal hedef (verim / son 3 yıl)',.020,'',''],['Literatür yöntemi: Ramos ve diğ. SVM',.058,'',''],['Sinir ağı (MLP, gömmeler)',.060,'','']];
+const dmax=.065,yuz=v=>Math.abs(v)/dmax*50;
+document.getElementById('deneyler').innerHTML=den.map(([a,v,k,t])=>`<div class="r"><span>${a}${t?`<span class="tag ${k}">${t}</span>`:''}</span><div class="t">${v<0?`<div class="esik" style="left:${50-yuz(.005)}%"></div>`:''}<div class="b" data-tip="${a}: ${(v>0?'+':'')+String(v.toFixed(3)).replace('.',',')}" style="${v<0?`right:50%;width:${yuz(v)}%;background:${k==='ok'?'var(--s1)':'var(--s2)'}`:`left:50%;width:${Math.max(yuz(v),.6)}%;background:var(--gri)`}"></div></div><span class="v">${(v>0?'+':'−')+Math.abs(v).toFixed(3).replace('.',',')}</span></div>`).join('');
+
+const sog=[['1982–91',1321],['1992–01',1291],['2002–11',1260],['2012–21',1160],['2022–26',968]];
+ciz('soguk',(s,W,H)=>{
+ const m={l:44,r:104,t:16,b:26},y=v=>H-m.b-v/1400*(H-m.t-m.b),bw=(W-m.l-m.r)/sog.length;
+ let o=`<svg viewBox="0 0 ${W} ${H}">`;
+ [0,500,1000].forEach(v=>{o+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)"/><text x="${m.l-6}" y="${y(v)+4}" text-anchor="end" fill="var(--mut)">${v.toLocaleString('tr-TR')}</text>`});
+ sog.forEach(([a,v],i)=>{const x=m.l+i*bw;o+=`<rect x="${x+bw*.15}" y="${y(v)}" width="${bw*.7}" height="${y(0)-y(v)}" rx="3" fill="var(--s1)" opacity="${.55+i*.1}" data-tip="${a}: ${v.toLocaleString('tr-TR')} saat"/><text x="${x+bw/2}" y="${y(v)-6}" text-anchor="middle" fill="var(--ink)">${v.toLocaleString('tr-TR')}</text><text x="${x+bw/2}" y="${H-8}" text-anchor="middle" fill="var(--mut)">${W<460?a.slice(2,7):a}</text>`});
+ [[818,'Aydın 818'],[520,'Memecik 520']].forEach(([v,l])=>{o+=`<line x1="${m.l}" x2="${W-m.r+4}" y1="${y(v)}" y2="${y(v)}" stroke="var(--s3)" stroke-width="1.5" stroke-dasharray="5 4"/><text x="${W-m.r+8}" y="${y(v)+4}" fill="var(--s3)">${l}</text>`});
+ s.innerHTML=o+'</svg>';
+});
+
+const cm=[['Bugün (2016–2025)',3.1,3.1,3.1],['SSP1-2.6, 2040–59',5.2,2.9,14.7],['SSP1-2.6, 2080–99',5.2,2.9,20.9],['SSP2-4.5, 2040–59',7.1,2.9,16.5],['SSP2-4.5, 2080–99',13.2,5.0,35.6],['SSP5-8.5, 2040–59',12.3,3.1,22.3],['SSP5-8.5, 2080–99',40.8,20.9,71.1]];
+document.getElementById('cmip').innerHTML=cm.map(([a,v,l,h])=>`<div class="r" style="grid-template-columns:minmax(8em,11em) minmax(0,1fr) 3.4em"><span>${a}</span><div class="t" style="background:none;border-left:1px solid var(--rule)"><div class="b" style="left:${l*1.3}%;width:${Math.max((h-l)*1.3,.5)}%;background:color-mix(in srgb,var(--s3) 30%,transparent)" data-tip="${a}: %10–%90 aralığı ${String(l).replace('.',',')}–${String(h).replace('.',',')}%"></div><div class="b" style="left:0;width:${v*1.3}%;height:6px;top:8px;background:var(--s3)" data-tip="${a}: medyan %${String(v).replace('.',',')}"></div></div><span class="v">%${String(Math.round(v))}</span></div>`).join('');
+
+const mk=[['1. Giriş','Rekolte tahmininin değeri; TÜİK ve UZZK yöntemleri; katkılar: sızıntısız, ileriye dönük, günlük çalışan ilçe sistemi.'],['2. Veri','TÜİK ilçe paneli (2004–2025, idari tahmin), TÜİK/UZZK resmî tahminleri, NASA POWER, ERA5-Land, SEAS5, TerraClimate, MODIS, Landsat/Sentinel-2, FAOSTAT.'],['3. Yöntem','Tahmin tarihine göre sızıntısız özellikler; GBM; eğitim penceresi yıl ≤ Y−h; TÜİK kalibrasyonu; aralıklar; 22 sızıntı testi.'],['4. Sonuçlar','Tahmin tarihine göre doğruluk, naive karşılaştırma, beceri skoru, HLN-DM, il ve Türkiye toplamı, 2026 gerçek zamanlı test.'],['5. Neden daha iyi olmuyor','Hata dağılımda; hava bölgesel-yıllık; il düzeyi tavan; ölçüt yanlılığı; ~30 negatif sonuç; temel modeller.'],['6. İklim maruziyeti','Soğuklama 1982–2026, çeşit eşikleri, CMIP6 SSP senaryoları, üretim ağırlıklı risk haritası.'],['7. Tartışma','Hedefin idari niteliği, sulama/ağaç yaşı eksikliği, 14 yılın ölçüm gücü, Genel Tarım Sayımı ile genişleme.'],['8. Sonuç','Operasyonel sistem, dürüst doğrulama, uzun vadeli risk; 2026 bağımsız test sonucu.']];
+document.getElementById('makale').innerHTML=mk.map(([a,b])=>`<div><h3>${a}</h3><p>${b}</p></div>`).join('');
+bagla(document);
+}
+</script>

@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the project report below."
+title: "OliveCast-TR: District-Level Olive Yield and Harvest Forecasting in Türkiye"
+type: software
+authors:
+  - family-names: "Taşçı"
+    given-names: "Zeynep"
+    affiliation: "Marmara University"
+  - family-names: "Yaramış"
+    given-names: "Abdulsamet"
+    affiliation: "Marmara University"
+repository-code: "https://github.com/Apollous1592/olivecast-tr"
+license: MIT
+keywords:
+  - olive
+  - yield forecasting
+  - alternate bearing
+  - gradient boosting
+  - Türkiye
+preferred-citation:
+  type: report
+  title: "District-Level Olive Yield and Harvest Forecasting in Türkiye Using Open Agro-Climatic Data and Machine Learning"
+  authors:
+    - family-names: "Taşçı"
+      given-names: "Zeynep"
+    - family-names: "Yaramış"
+      given-names: "Abdulsamet"
+  institution:
+    name: "Marmara University, Department of Electrical and Electronics Engineering"
+    city: "Istanbul"
+    country: TR
+  year: 2026
+  month: 12
+  notes: "EE4197 Engineering Project Report"
+  url: "https://github.com/Apollous1592/olivecast-tr"

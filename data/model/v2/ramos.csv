@@ -1,0 +1,13 @@
+yontem,kume,RMSE,MAE,R2,wMAPE_havuz,wMAPE_yil_ort
+y_t1,tum birimler,9.255,6.86,-0.284,0.4798,0.478
+ort3_h1,tum birimler,7.588,5.799,0.137,0.3973,0.3774
+secili_1mart,tum birimler,7.53,5.548,0.15,0.4037,0.356
+secili_1haziran,tum birimler,7.436,5.523,0.171,0.3999,0.3568
+rf|genisleyen_pencere,tum birimler,8.465,6.455,-0.074,0.4354,0.4177
+rf|yili_disarida_birak,tum birimler,8.499,6.465,-0.082,0.4342,0.4184
+svr_rbf|genisleyen_pencere,tum birimler,8.288,6.248,-0.029,0.4392,0.4144
+svr_rbf|yili_disarida_birak,tum birimler,8.329,6.268,-0.04,0.4445,0.4172
+rf|yili_disarida_birak,en kotu 19 birim cikarildi,7.498,5.779,-0.017,0.4116,0.3984
+secili_1haziran,ayni 19 birim cikarildi (rf),6.587,5.004,0.215,0.3764,0.3392
+svr_rbf|yili_disarida_birak,en kotu 19 birim cikarildi,7.329,5.613,-0.024,0.4237,0.4016
+secili_1haziran,ayni 19 birim cikarildi (svr_rbf),6.526,4.979,0.188,0.3773,0.3397

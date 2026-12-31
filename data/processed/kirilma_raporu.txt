@@ -1,0 +1,236 @@
+ESLEME SONRASI SUREKLILIK DENETIMI (tur=toplam)
+==================================================
+oran = kirilma yilindaki toplam agac / bir onceki yil toplam agac (1'e yakin = iyi)
+
+Aydin Merkez-Efeler                                            kirilma 2013: agac     2533 ->     2527 bin  oran  1.00 | verim  12.6 ->  12.5 kg
+Hatay Antakya-Iskenderun                                       kirilma 2013: agac     3996 ->     4180 bin  oran  1.05 | verim  18.3 ->  17.4 kg
+Mugla Mentese-Fethiye                                          kirilma 2013: agac     3135 ->     3014 bin  oran  0.96 | verim  12.4 ->   8.5 kg
+Manisa Merkez (Sehzadeler-Yunusemre)                           kirilma 2013: agac      699 ->      715 bin  oran  1.02 | verim  16.4 ->  10.8 kg
+Antalya Merkez (Muratpasa-Kepez-Konyaalti-Aksu-Dosemealti)     kirilma 2008: agac      598 ->      550 bin  oran  0.92 | verim  35.0 ->  31.5 kg
+Mersin Merkez (Akdeniz-Mezitli-Toroslar-Yenisehir)             kirilma 2008: agac      591 ->      591 bin  oran  1.00 | verim  27.4 ->  20.1 kg
+Adana Seyhan-Yuregir-Saricam-Cukurova                          kirilma 2009: agac      592 ->      723 bin  oran  1.22 | verim  31.1 ->  29.0 kg
+Denizli Merkez-Pamukkale                                       kirilma 2013: agac      209 ->      218 bin  oran  1.04 | verim  19.3 ->  10.5 kg
+Kahramanmaras Merkez                                           kirilma 2013: agac     1203 ->     1285 bin  oran  1.07 | verim   4.6 ->   6.0 kg
+Sanliurfa Merkez                                               kirilma 2013: agac      416 ->      418 bin  oran  1.01 | verim  11.4 ->   9.7 kg
+Mardin Merkez                                                  kirilma 2013: agac      103 ->      103 bin  oran  1.00 | verim  16.0 ->   8.3 kg
+Izmir Konak-Bayrakli-Karabaglar                                kirilma 2012: agac        6 ->       10 bin  oran  1.72 | verim  10.5 ->  19.1 kg
+Tekirdag Merkez                                                kirilma 2013: agac        2 ->        3 bin  oran  1.10 | verim  15.2 ->   9.3 kg
+Balikesir Merkez                                               kirilma 2013: agac        7 ->        7 bin  oran  1.07 | verim  13.9 ->   9.0 kg
+Trabzon Merkez                                                 kirilma 2013: agac        1 ->        2 bin  oran  1.18 | verim  10.3 ->   4.0 kg
+
+Kalan agac sicramalari (uretim bakimindan ilk 120 birim, |degisim| > %25):
+  Adana Ceyhan                                  2005  oran  1.29
+  Adana Ceyhan                                  2006  oran  1.68
+  Adana Karaisalı                               2005  oran  1.29
+  Adana Karaisalı                               2006  oran  1.87
+  Adana Kozan                                   2006  oran  1.28
+  Adana Kozan                                   2010  oran  0.60
+  Adana Kozan                                   2020  oran  2.26
+  Adana Seyhan-Yuregir-Saricam-Cukurova         2006  oran  1.71
+  Adana Seyhan-Yuregir-Saricam-Cukurova         2010  oran  0.75
+  Adana Seyhan-Yuregir-Saricam-Cukurova         2012  oran  1.28
+  Adana Seyhan-Yuregir-Saricam-Cukurova         2018  oran  1.27
+  Antalya Alanya                                2006  oran  1.42
+  Antalya Alanya                                2008  oran  1.79
+  Antalya Alanya                                2017  oran  1.48
+  Antalya Gazipaşa                              2006  oran  2.04
+  Antalya Gazipaşa                              2009  oran  1.55
+  Antalya Kaş                                   2021  oran  1.63
+  Antalya Manavgat                              2008  oran  1.79
+  Antalya Manavgat                              2021  oran  0.80
+  Antalya Manavgat                              2022  oran  1.27
+  Antalya Merkez (Muratpasa-Kepez-Konyaalti-Aksu-Dosemealti) 2009  oran  1.89
+  Antalya Serik                                 2008  oran  1.48
+  Antalya Serik                                 2019  oran  0.68
+  Antalya Serik                                 2020  oran  1.48
+  Aydın Buharkent                               2007  oran  8.55
+  Aydın Buharkent                               2009  oran  0.11
+  Aydın Buharkent                               2015  oran  1.69
+  Aydın Didim                                   2006  oran  1.28
+  Aydın Didim                                   2011  oran  1.34
+  Aydın Karacasu                                2006  oran  1.27
+  Aydın Karacasu                                2007  oran  1.44
+  Aydın Kuşadası                                2006  oran  1.35
+  Balıkesir Edremit                             2006  oran  0.30
+  Balıkesir Edremit                             2007  oran  3.33
+  Bilecik Osmaneli                              2016  oran  0.78
+  Bilecik Osmaneli                              2025  oran  1.33
+  Bursa Nilüfer                                 2019  oran  0.71
+  Bursa Nilüfer                                 2020  oran  1.51
+  Bursa Osmangazi                               2017  oran  0.77
+  Bursa İznik                                   2017  oran  1.50
+  Denizli Kale                                  2017  oran  1.33
+  Denizli Merkez-Pamukkale                      2006  oran  1.30
+  Denizli Merkez-Pamukkale                      2020  oran  1.50
+  Denizli Merkez-Pamukkale                      2025  oran  1.40
+  Denizli Sarayköy                              2006  oran  1.30
+  Gaziantep Nizip                               2008  oran  1.40
+  Gaziantep Oğuzeli                             2006  oran  2.08
+  Gaziantep Oğuzeli                             2010  oran  0.40
+  Gaziantep Oğuzeli                             2012  oran  8.04
+  Gaziantep Şahinbey                            2006  oran  1.41
+  Gaziantep Şahinbey                            2007  oran  1.69
+  Gaziantep Şahinbey                            2010  oran  0.13
+  Gaziantep Şahinbey                            2013  oran 11.59
+  Gaziantep Şahinbey                            2014  oran  1.28
+  Gaziantep Şehitkamil                          2006  oran  1.73
+  Gaziantep Şehitkamil                          2007  oran  0.28
+  Gaziantep Şehitkamil                          2009  oran  1.26
+  Gaziantep Şehitkamil                          2011  oran  3.32
+  Gaziantep Şehitkamil                          2012  oran  3.06
+  Gaziantep Şehitkamil                          2013  oran  0.73
+  Gaziantep Şehitkamil                          2014  oran  1.35
+  Hatay Altınözü                                2007  oran  1.35
+  Hatay Altınözü                                2014  oran  1.26
+  Hatay Antakya-Iskenderun                      2006  oran  1.49
+  Hatay Belen                                   2005  oran  1.53
+  Hatay Belen                                   2011  oran  0.25
+  Hatay Belen                                   2020  oran  4.58
+  Hatay Dörtyol                                 2005  oran  1.54
+  Hatay Dörtyol                                 2006  oran  1.56
+  Hatay Dörtyol                                 2016  oran  0.77
+  Hatay Erzin                                   2006  oran  1.58
+  Hatay Erzin                                   2015  oran  0.64
+  Hatay Kırıkhan                                2006  oran  2.18
+  Hatay Kırıkhan                                2020  oran  0.79
+  Hatay Reyhanlı                                2005  oran  1.80
+  Hatay Reyhanlı                                2006  oran  1.47
+  Hatay Samandağ                                2006  oran  1.25
+  Hatay Samandağ                                2017  oran  1.48
+  Hatay Yayladağı                               2011  oran  0.40
+  Hatay Yayladağı                               2014  oran  1.61
+  Hatay Yayladağı                               2020  oran  2.08
+  Kahramanmaras Merkez                          2015  oran  1.37
+  Karaman Merkez                                2006  oran  1.31
+  Karaman Merkez                                2012  oran  1.86
+  Karaman Merkez                                2020  oran  1.27
+  Karaman Merkez                                2022  oran  1.36
+  Kilis Merkez                                  2011  oran  0.76
+  Kilis Merkez                                  2012  oran  1.30
+  Kilis Merkez                                  2015  oran  1.35
+  Kilis Musabeyli                               2010  oran  0.49
+  Kilis Musabeyli                               2012  oran  2.86
+  Kilis Musabeyli                               2015  oran  1.39
+  Kilis Musabeyli                               2020  oran  0.28
+  Kilis Musabeyli                               2025  oran  2.68
+  Kilis Polateli                                2005  oran  1.41
+  Kilis Polateli                                2006  oran  1.59
+  Kilis Polateli                                2012  oran  3.72
+  Kilis Polateli                                2014  oran  1.58
+  Manisa Ahmetli                                2005  oran  1.35
+  Manisa Ahmetli                                2006  oran  1.55
+  Manisa Ahmetli                                2007  oran  1.81
+  Manisa Ahmetli                                2008  oran  1.35
+  Manisa Ahmetli                                2011  oran  0.25
+  Manisa Ahmetli                                2012  oran  1.89
+  Manisa Ahmetli                                2019  oran  1.63
+  Manisa Ahmetli                                2020  oran  1.36
+  Manisa Ahmetli                                2021  oran  1.45
+  Manisa Akhisar                                2006  oran  1.39
+  Manisa Gölmarmara                             2007  oran  1.29
+  Manisa Gölmarmara                             2010  oran  1.46
+  Manisa Gölmarmara                             2011  oran  1.33
+  Manisa Gördes                                 2007  oran  2.28
+  Manisa Gördes                                 2008  oran  1.40
+  Manisa Gördes                                 2024  oran  1.54
+  Manisa Köprübaşı                              2006  oran  1.45
+  Manisa Köprübaşı                              2007  oran  3.49
+  Manisa Köprübaşı                              2008  oran  1.32
+  Manisa Köprübaşı                              2014  oran  1.47
+  Manisa Köprübaşı                              2016  oran  1.33
+  Manisa Köprübaşı                              2020  oran  1.47
+  Manisa Köprübaşı                              2025  oran  1.42
+  Manisa Kırkağaç                               2008  oran  1.29
+  Manisa Salihli                                2006  oran  2.42
+  Manisa Salihli                                2020  oran  1.30
+  Manisa Salihli                                2023  oran  1.54
+  Manisa Saruhanlı                              2006  oran  1.47
+  Manisa Saruhanlı                              2022  oran  1.28
+  Manisa Saruhanlı                              2024  oran  1.52
+  Manisa Soma                                   2025  oran  1.28
+  Manisa Turgutlu                               2025  oran  2.14
+  Mersin Erdemli                                2005  oran  1.26
+  Mersin Erdemli                                2019  oran  1.42
+  Mersin Gülnar                                 2005  oran  1.32
+  Mersin Gülnar                                 2006  oran  1.56
+  Mersin Gülnar                                 2007  oran  0.75
+  Mersin Gülnar                                 2014  oran  0.76
+  Mersin Gülnar                                 2019  oran  1.78
+  Mersin Merkez (Akdeniz-Mezitli-Toroslar-Yenisehir) 2006  oran  1.58
+  Mersin Merkez (Akdeniz-Mezitli-Toroslar-Yenisehir) 2010  oran  0.59
+  Mersin Merkez (Akdeniz-Mezitli-Toroslar-Yenisehir) 2025  oran  1.61
+  Mersin Mut                                    2005  oran  1.62
+  Mersin Mut                                    2006  oran  2.19
+  Mersin Mut                                    2007  oran  1.26
+  Mersin Mut                                    2008  oran  1.27
+  Mersin Silifke                                2005  oran  2.52
+  Mersin Silifke                                2017  oran  1.30
+  Mersin Tarsus                                 2006  oran  1.51
+  Mersin Tarsus                                 2012  oran  1.51
+  Mugla Mentese-Fethiye                         2008  oran  1.26
+  Mugla Mentese-Fethiye                         2010  oran  1.30
+  Muğla Bodrum                                  2010  oran  0.34
+  Muğla Bodrum                                  2013  oran  3.19
+  Muğla Dalaman                                 2016  oran  2.88
+  Muğla Köyceğiz                                2021  oran  5.64
+  Muğla Köyceğiz                                2022  oran  0.18
+  Muğla Milas                                   2010  oran  1.32
+  Muğla Milas                                   2023  oran  1.44
+  Muğla Ula                                     2023  oran  0.70
+  Muğla Ula                                     2025  oran  1.50
+  Osmaniye Düziçi                               2005  oran  1.30
+  Osmaniye Düziçi                               2006  oran  5.01
+  Osmaniye Düziçi                               2007  oran  0.69
+  Osmaniye Düziçi                               2012  oran  0.16
+  Osmaniye Düziçi                               2013  oran  6.45
+  Osmaniye Düziçi                               2019  oran  1.48
+  Osmaniye Düziçi                               2022  oran  1.51
+  Osmaniye Kadirli                              2006  oran  2.62
+  Osmaniye Kadirli                              2008  oran  1.25
+  Osmaniye Kadirli                              2010  oran  1.26
+  Osmaniye Kadirli                              2020  oran  1.59
+  Osmaniye Kadirli                              2021  oran  0.67
+  Osmaniye Merkez                               2006  oran  1.28
+  Osmaniye Merkez                               2007  oran  1.33
+  Osmaniye Merkez                               2013  oran  2.14
+  Osmaniye Sumbas                               2006  oran  2.49
+  Osmaniye Sumbas                               2009  oran  0.15
+  Osmaniye Sumbas                               2010  oran 10.42
+  Osmaniye Sumbas                               2020  oran  1.54
+  Osmaniye Toprakkale                           2006  oran  3.14
+  Osmaniye Toprakkale                           2009  oran  0.12
+  Osmaniye Toprakkale                           2010  oran 10.01
+  Osmaniye Toprakkale                           2020  oran  0.78
+  Osmaniye Toprakkale                           2025  oran  1.54
+  Sakarya Geyve                                 2007  oran  1.31
+  Sakarya Geyve                                 2010  oran  3.38
+  Tekirdağ Şarköy                               2006  oran  1.46
+  Tekirdağ Şarköy                               2007  oran  2.21
+  Çanakkale Bayramiç                            2009  oran  1.38
+  Çanakkale Merkez                              2009  oran  1.37
+  İzmir Bergama                                 2007  oran  1.42
+  İzmir Bergama                                 2019  oran  1.86
+  İzmir Bergama                                 2021  oran  0.64
+  İzmir Bergama                                 2022  oran  2.17
+  İzmir Bergama                                 2024  oran  0.53
+  İzmir Dikili                                  2012  oran  1.45
+  İzmir Foça                                    2006  oran  1.64
+  İzmir Foça                                    2010  oran  0.76
+  İzmir Foça                                    2011  oran  1.32
+  İzmir Karaburun                               2023  oran  0.61
+  İzmir Kiraz                                   2005  oran  1.33
+  İzmir Kiraz                                   2006  oran  1.52
+  İzmir Kiraz                                   2009  oran  1.65
+  İzmir Kiraz                                   2014  oran  0.72
+  İzmir Menemen                                 2007  oran  2.13
+  İzmir Menemen                                 2022  oran  1.84
+  İzmir Tire                                    2022  oran  1.40
+  İzmir Urla                                    2009  oran  1.30
+  İzmir Çeşme                                   2015  oran  0.67
+  İzmir Çeşme                                   2016  oran  1.48
+  İzmir Ödemiş                                  2005  oran  1.29
+  İzmir Ödemiş                                  2006  oran  1.57
+  İzmir Ödemiş                                  2007  oran  0.67
+  İzmir Ödemiş                                  2019  oran  1.28
+
+toplam birim sayisi: 352 (ham ilce kodu: 389)

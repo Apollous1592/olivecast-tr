@@ -1,0 +1,161 @@
+kesim,seviye,yontem,grup,n,kapsam,genislik,winkler
+1 Haziran,0.8,conformal,Aydın,176,0.6477,14.5816,29.5945
+1 Haziran,0.8,conformal,Diğer,924,0.7532,14.5248,25.3169
+1 Haziran,0.8,conformal,Manisa (Akhisar hariç),66,0.7424,14.5816,33.9169
+1 Haziran,0.8,conformal,Manisa Akhisar,11,0.6364,14.5816,25.8653
+1 Haziran,0.8,conformal,İzmir,176,0.6364,14.5789,37.49
+1 Haziran,0.8,gauss,Aydın,176,0.733,16.1174,28.6857
+1 Haziran,0.8,gauss,Diğer,924,0.7911,16.0021,25.1201
+1 Haziran,0.8,gauss,Manisa (Akhisar hariç),66,0.7576,16.1176,33.5769
+1 Haziran,0.8,gauss,Manisa Akhisar,11,0.6364,16.1032,24.6893
+1 Haziran,0.8,gauss,İzmir,176,0.6705,16.0928,36.4755
+1 Haziran,0.8,olcekli,Aydın,176,0.7614,20.5537,29.3535
+1 Haziran,0.8,olcekli,Diğer,924,0.7641,16.8661,25.9816
+1 Haziran,0.8,olcekli,Manisa (Akhisar hariç),66,0.7273,14.4139,35.4506
+1 Haziran,0.8,olcekli,Manisa Akhisar,11,0.4545,11.5404,29.8831
+1 Haziran,0.8,olcekli,İzmir,176,0.8409,22.8727,32.3565
+1 Haziran,0.8,olcekli_aci,Aydın,176,0.7898,20.634,29.0987
+1 Haziran,0.8,olcekli_aci,Diğer,924,0.7641,17.0019,26.1795
+1 Haziran,0.8,olcekli_aci,Manisa (Akhisar hariç),66,0.7424,14.515,35.5447
+1 Haziran,0.8,olcekli_aci,Manisa Akhisar,11,0.5455,11.7837,29.9536
+1 Haziran,0.8,olcekli_aci,İzmir,176,0.8239,23.0288,32.3991
+1 Haziran,0.8,olcekli_fark,Aydın,176,0.858,25.2947,30.91
+1 Haziran,0.8,olcekli_fark,Diğer,924,0.7435,16.2595,25.7019
+1 Haziran,0.8,olcekli_fark,Manisa (Akhisar hariç),66,0.7727,16.8872,32.1946
+1 Haziran,0.8,olcekli_fark,Manisa Akhisar,11,0.3636,9.9744,32.3269
+1 Haziran,0.8,olcekli_fark,İzmir,176,0.8807,26.8087,36.885
+1 Haziran,0.9,conformal,Aydın,176,0.8011,19.1627,37.3105
+1 Haziran,0.9,conformal,Diğer,924,0.8745,18.802,32.0099
+1 Haziran,0.9,conformal,Manisa (Akhisar hariç),66,0.8333,19.1748,48.1654
+1 Haziran,0.9,conformal,Manisa Akhisar,11,0.8182,18.7218,26.6662
+1 Haziran,0.9,conformal,İzmir,176,0.75,19.0241,50.8498
+1 Haziran,0.9,gauss,Aydın,176,0.8239,20.4839,35.6692
+1 Haziran,0.9,gauss,Diğer,924,0.895,20.0059,31.4844
+1 Haziran,0.9,gauss,Manisa (Akhisar hariç),66,0.8939,20.5672,47.0576
+1 Haziran,0.9,gauss,Manisa Akhisar,11,0.8182,19.9623,24.9596
+1 Haziran,0.9,gauss,İzmir,176,0.7841,20.3408,48.4783
+1 Haziran,0.9,olcekli,Aydın,176,0.9261,27.4805,34.5723
+1 Haziran,0.9,olcekli,Diğer,924,0.8918,23.1985,31.9876
+1 Haziran,0.9,olcekli,Manisa (Akhisar hariç),66,0.803,20.7091,49.6078
+1 Haziran,0.9,olcekli,Manisa Akhisar,11,0.7273,16.6498,34.0323
+1 Haziran,0.9,olcekli,İzmir,176,0.9261,30.0616,37.3344
+1 Haziran,0.9,olcekli_aci,Aydın,176,0.9205,27.1916,34.8277
+1 Haziran,0.9,olcekli_aci,Diğer,924,0.882,22.9373,32.4439
+1 Haziran,0.9,olcekli_aci,Manisa (Akhisar hariç),66,0.803,20.4003,50.6837
+1 Haziran,0.9,olcekli_aci,Manisa Akhisar,11,0.7273,16.4723,34.1294
+1 Haziran,0.9,olcekli_aci,İzmir,176,0.9205,29.7395,37.8237
+1 Haziran,0.9,olcekli_fark,Aydın,176,0.9602,33.6711,37.2481
+1 Haziran,0.9,olcekli_fark,Diğer,924,0.8885,22.6843,31.4286
+1 Haziran,0.9,olcekli_fark,Manisa (Akhisar hariç),66,0.9091,24.057,44.9416
+1 Haziran,0.9,olcekli_fark,Manisa Akhisar,11,0.6364,14.7758,30.9935
+1 Haziran,0.9,olcekli_fark,İzmir,176,0.9261,35.148,45.2944
+1 Kasim,0.8,conformal,Aydın,176,0.7386,13.6644,22.9488
+1 Kasim,0.8,conformal,Diğer,924,0.7792,13.6083,20.7327
+1 Kasim,0.8,conformal,Manisa (Akhisar hariç),66,0.803,13.6613,24.5492
+1 Kasim,0.8,conformal,Manisa Akhisar,11,0.9091,13.6032,18.9544
+1 Kasim,0.8,conformal,İzmir,176,0.6818,13.6652,25.4664
+1 Kasim,0.8,gauss,Aydın,176,0.7784,15.0031,22.6636
+1 Kasim,0.8,gauss,Diğer,924,0.829,14.9091,20.7588
+1 Kasim,0.8,gauss,Manisa (Akhisar hariç),66,0.8485,14.9977,24.7853
+1 Kasim,0.8,gauss,Manisa Akhisar,11,0.9091,14.9004,19.6741
+1 Kasim,0.8,gauss,İzmir,176,0.75,15.014,24.9798
+1 Kasim,0.8,olcekli,Aydın,176,0.8466,20.6419,24.1234
+1 Kasim,0.8,olcekli,Diğer,924,0.8052,17.0226,23.0664
+1 Kasim,0.8,olcekli,Manisa (Akhisar hariç),66,0.7879,14.4322,26.8442
+1 Kasim,0.8,olcekli,Manisa Akhisar,11,0.7273,11.4461,21.4324
+1 Kasim,0.8,olcekli,İzmir,176,0.892,22.9745,26.0551
+1 Kasim,0.8,olcekli_aci,Aydın,176,0.8352,20.0603,23.9935
+1 Kasim,0.8,olcekli_aci,Diğer,924,0.7944,16.5313,23.0394
+1 Kasim,0.8,olcekli_aci,Manisa (Akhisar hariç),66,0.7727,14.004,26.9767
+1 Kasim,0.8,olcekli_aci,Manisa Akhisar,11,0.7273,11.0462,21.0619
+1 Kasim,0.8,olcekli_aci,İzmir,176,0.8864,22.3215,25.9407
+1 Kasim,0.8,olcekli_fark,Aydın,176,0.9091,25.2596,27.5542
+1 Kasim,0.8,olcekli_fark,Diğer,924,0.7922,15.9758,22.6833
+1 Kasim,0.8,olcekli_fark,Manisa (Akhisar hariç),66,0.8182,16.6238,26.3515
+1 Kasim,0.8,olcekli_fark,Manisa Akhisar,11,0.6364,9.6339,21.3627
+1 Kasim,0.8,olcekli_fark,İzmir,176,0.9205,26.5512,29.5897
+1 Kasim,0.9,conformal,Aydın,176,0.8693,17.7193,28.2583
+1 Kasim,0.9,conformal,Diğer,924,0.8929,17.5188,25.3483
+1 Kasim,0.9,conformal,Manisa (Akhisar hariç),66,0.9091,17.7248,33.9939
+1 Kasim,0.9,conformal,Manisa Akhisar,11,0.9091,17.3973,24.125
+1 Kasim,0.9,conformal,İzmir,176,0.8125,17.7419,31.4619
+1 Kasim,0.9,gauss,Aydın,176,0.892,19.0556,27.8783
+1 Kasim,0.9,gauss,Diğer,924,0.9134,18.7769,25.3315
+1 Kasim,0.9,gauss,Manisa (Akhisar hariç),66,0.9242,19.0692,34.241
+1 Kasim,0.9,gauss,Manisa Akhisar,11,0.9091,18.6378,24.3026
+1 Kasim,0.9,gauss,İzmir,176,0.8466,19.0431,30.4182
+1 Kasim,0.9,olcekli,Aydın,176,0.9659,27.0292,29.2739
+1 Kasim,0.9,olcekli,Diğer,924,0.9113,22.6612,28.8438
+1 Kasim,0.9,olcekli,Manisa (Akhisar hariç),66,0.8788,19.8738,37.0871
+1 Kasim,0.9,olcekli,Manisa Akhisar,11,0.9091,15.6893,29.739
+1 Kasim,0.9,olcekli,İzmir,176,0.9545,29.7481,31.4282
+1 Kasim,0.9,olcekli_aci,Aydın,176,0.9659,26.4633,28.899
+1 Kasim,0.9,olcekli_aci,Diğer,924,0.9048,22.141,28.7883
+1 Kasim,0.9,olcekli_aci,Manisa (Akhisar hariç),66,0.8636,19.4197,37.4977
+1 Kasim,0.9,olcekli_aci,Manisa Akhisar,11,0.9091,15.2398,29.033
+1 Kasim,0.9,olcekli_aci,İzmir,176,0.9489,29.0958,31.219
+1 Kasim,0.9,olcekli_fark,Aydın,176,0.9886,34.4335,36.0155
+1 Kasim,0.9,olcekli_fark,Diğer,924,0.9113,22.758,28.4217
+1 Kasim,0.9,olcekli_fark,Manisa (Akhisar hariç),66,0.9091,24.0499,35.0222
+1 Kasim,0.9,olcekli_fark,Manisa Akhisar,11,0.9091,14.5201,27.5993
+1 Kasim,0.9,olcekli_fark,İzmir,176,0.983,35.8853,38.2567
+1 Haziran,0.8,conformal,olcek dusuk,451,0.8027,14.5379,21.8944
+1 Haziran,0.8,conformal,olcek orta,451,0.7339,14.5358,26.1425
+1 Haziran,0.8,conformal,olcek yuksek,451,0.6319,14.5536,35.6053
+1 Haziran,0.8,gauss,olcek dusuk,451,0.8559,16.0221,22.1259
+1 Haziran,0.8,gauss,olcek orta,451,0.7805,16.021,25.8574
+1 Haziran,0.8,gauss,olcek yuksek,451,0.6585,16.063,34.4268
+1 Haziran,0.8,olcekli,olcek dusuk,451,0.6098,10.2323,24.1607
+1 Haziran,0.8,olcekli,olcek orta,451,0.8204,17.2522,25.3092
+1 Haziran,0.8,olcekli,olcek yuksek,451,0.878,26.408,33.7595
+1 Haziran,0.8,olcekli_aci,olcek dusuk,451,0.6098,10.3666,24.2771
+1 Haziran,0.8,olcekli_aci,olcek orta,451,0.8271,17.4023,25.3873
+1 Haziran,0.8,olcekli_aci,olcek yuksek,451,0.8803,26.5151,33.9032
+1 Haziran,0.8,olcekli_fark,olcek dusuk,451,0.694,13.2527,23.5891
+1 Haziran,0.8,olcekli_fark,olcek orta,451,0.7982,18.2758,26.1963
+1 Haziran,0.8,olcekli_fark,olcek yuksek,451,0.8315,24.8311,34.8286
+1 Haziran,0.9,conformal,olcek dusuk,451,0.9202,18.8109,27.7043
+1 Haziran,0.9,conformal,olcek orta,451,0.8647,18.8732,33.0134
+1 Haziran,0.9,conformal,olcek yuksek,451,0.7539,19.002,46.9665
+1 Haziran,0.9,gauss,olcek dusuk,451,0.9357,19.9845,27.7683
+1 Haziran,0.9,gauss,olcek orta,451,0.8869,20.1157,32.2009
+1 Haziran,0.9,gauss,olcek yuksek,451,0.7894,20.3157,44.8687
+1 Haziran,0.9,olcekli,olcek dusuk,451,0.8049,14.9976,30.1925
+1 Haziran,0.9,olcekli,olcek orta,451,0.9246,23.8164,30.612
+1 Haziran,0.9,olcekli,olcek yuksek,451,0.9557,34.6068,40.8819
+1 Haziran,0.9,olcekli_aci,olcek dusuk,451,0.7916,14.8303,30.9615
+1 Haziran,0.9,olcekli_aci,olcek orta,451,0.9246,23.5249,30.9522
+1 Haziran,0.9,olcekli_aci,olcek yuksek,451,0.9446,34.2424,41.1581
+1 Haziran,0.9,olcekli_fark,olcek dusuk,451,0.867,18.9932,29.0606
+1 Haziran,0.9,olcekli_fark,olcek orta,451,0.9202,24.9583,31.5994
+1 Haziran,0.9,olcekli_fark,olcek yuksek,451,0.918,33.2608,43.2747
+1 Kasim,0.8,conformal,olcek dusuk,451,0.8071,13.6057,19.8207
+1 Kasim,0.8,conformal,olcek orta,451,0.7805,13.6227,19.9114
+1 Kasim,0.8,conformal,olcek yuksek,451,0.7029,13.6482,25.6933
+1 Kasim,0.8,gauss,olcek dusuk,451,0.8581,14.8993,20.0465
+1 Kasim,0.8,gauss,olcek orta,451,0.8226,14.9395,19.9292
+1 Kasim,0.8,gauss,olcek yuksek,451,0.7605,14.9788,25.254
+1 Kasim,0.8,olcekli,olcek dusuk,451,0.6452,10.2237,21.5765
+1 Kasim,0.8,olcekli,olcek orta,451,0.8803,17.2464,20.4716
+1 Kasim,0.8,olcekli,olcek yuksek,451,0.9357,26.8176,29.2429
+1 Kasim,0.8,olcekli_aci,olcek dusuk,451,0.6319,9.9037,21.868
+1 Kasim,0.8,olcekli_aci,olcek orta,451,0.867,16.7271,20.382
+1 Kasim,0.8,olcekli_aci,olcek yuksek,451,0.9313,26.0962,28.9008
+1 Kasim,0.8,olcekli_fark,olcek dusuk,451,0.7339,12.9573,21.2724
+1 Kasim,0.8,olcekli_fark,olcek orta,451,0.8581,17.932,22.0607
+1 Kasim,0.8,olcekli_fark,olcek yuksek,451,0.8803,24.7283,29.8175
+1 Kasim,0.9,conformal,olcek dusuk,451,0.9069,17.4816,24.4614
+1 Kasim,0.9,conformal,olcek orta,451,0.898,17.5846,23.7607
+1 Kasim,0.9,conformal,olcek yuksek,451,0.8359,17.6828,32.5796
+1 Kasim,0.9,gauss,olcek dusuk,451,0.9268,18.7206,24.6493
+1 Kasim,0.9,gauss,olcek orta,451,0.9246,18.8698,23.8521
+1 Kasim,0.9,gauss,olcek yuksek,451,0.8559,18.9924,31.7509
+1 Kasim,0.9,olcekli,olcek dusuk,451,0.816,14.2756,27.4822
+1 Kasim,0.9,olcekli,olcek orta,451,0.969,23.1635,25.4505
+1 Kasim,0.9,olcekli,olcek yuksek,451,0.9823,34.4368,36.0032
+1 Kasim,0.9,olcekli_aci,olcek dusuk,451,0.8027,13.9018,27.8924
+1 Kasim,0.9,olcekli_aci,olcek orta,451,0.9645,22.6088,25.1579
+1 Kasim,0.9,olcekli_aci,olcek yuksek,451,0.9823,33.7466,35.587
+1 Kasim,0.9,olcekli_fark,olcek dusuk,451,0.8869,18.8711,26.3413
+1 Kasim,0.9,olcekli_fark,olcek orta,451,0.9534,25.2726,28.0634
+1 Kasim,0.9,olcekli_fark,olcek yuksek,451,0.9512,33.7976,38.6078

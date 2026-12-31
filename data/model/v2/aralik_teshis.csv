@@ -1,0 +1,19 @@
+kesim,model,aralik,kapsama,ort_log_genislik,winkler,kacan,oynaklik_hata_rho
+-2,arama|secili,sabit,11/14,0.87,1.8,2022 2023 2024,0.13
+-2,arama|secili,oynakliga_olcekli,12/14,1.3,1.64,2014 2017,0.13
+-2,arama|secili,ikisinin_genisi,14/14,1.55,1.55,,0.13
+-1,arama|secili,sabit,11/14,0.85,1.73,2022 2023 2024,0.18
+-1,arama|secili,oynakliga_olcekli,11/14,1.93,2.19,2014 2015 2017,0.18
+-1,arama|secili,ikisinin_genisi,14/14,2.12,2.12,,0.18
+3,arama|secili,sabit,11/14,0.88,1.74,2022 2023 2024,0.01
+3,arama|secili,oynakliga_olcekli,11/14,1.87,2.23,2015 2016 2017,0.01
+3,arama|secili,ikisinin_genisi,14/14,2.04,2.04,,0.01
+6,arama|secili+tuik,sabit,10/14,0.76,1.57,2018 2022 2023 2024,0.41
+6,arama|secili+tuik,oynakliga_olcekli,10/14,1.23,1.96,2014 2017 2018 2022,0.41
+6,arama|secili+tuik,ikisinin_genisi,12/14,1.43,2.05,2018 2022,0.41
+10,arama|secili+tuik,sabit,10/14,0.76,1.57,2018 2022 2023 2024,0.44
+10,arama|secili+tuik,oynakliga_olcekli,10/14,1.23,1.95,2014 2017 2018 2022,0.44
+10,arama|secili+tuik,ikisinin_genisi,12/14,1.43,2.05,2018 2022,0.44
+11,arama|secili+tuik,sabit,11/14,0.19,0.5,2020 2023 2024,0.32
+11,arama|secili+tuik,oynakliga_olcekli,10/14,0.34,0.6,2014 2020 2023 2024,0.32
+11,arama|secili+tuik,ikisinin_genisi,11/14,0.4,0.57,2020 2023 2024,0.32

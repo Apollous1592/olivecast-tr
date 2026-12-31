@@ -1,0 +1,36 @@
+yontem,kapsam,birim_wMAPE,il_wMAPE,net_uretim_hatasi_bin_ton
+ort3,yil 2024,0.4834,0.4657,-1470.8
+ort3,yil 2022,0.5544,0.5264,-1347.4
+ort3,yil 2018,0.5638,0.5159,379.5
+ort3,il Aydın,0.3811,0.3051,-360.5
+ort3,il Manisa,0.4632,0.4264,-235.6
+ort3,il İzmir,0.4169,0.3481,-202.7
+ort3,birim Manisa Akhisar,0.4926,,-84.5
+arama|secili,yil 2024,0.5716,0.5446,-1810.0
+arama|secili,yil 2022,0.5402,0.516,-1312.0
+arama|secili,yil 2018,0.4573,0.429,322.7
+arama|secili,il Aydın,0.3858,0.3223,-549.9
+arama|secili,il Manisa,0.466,0.4208,-388.2
+arama|secili,il İzmir,0.4297,0.3855,-392.8
+arama|secili,birim Manisa Akhisar,0.4756,,-22.1
+hiyerarsik,yil 2024,0.5873,0.5622,-1904.7
+hiyerarsik,yil 2022,0.5879,0.5677,-1443.6
+hiyerarsik,yil 2018,0.5039,0.4428,-167.4
+hiyerarsik,il Aydın,0.3936,0.3238,-785.8
+hiyerarsik,il Manisa,0.4876,0.4579,-566.8
+hiyerarsik,il İzmir,0.4586,0.3903,-699.7
+hiyerarsik,birim Manisa Akhisar,0.5007,,-120.4
+arama|secili+tuik,yil 2024,0.3502,0.3087,-775.0
+arama|secili+tuik,yil 2022,0.4955,0.4683,-1154.2
+arama|secili+tuik,yil 2018,0.5202,0.4967,809.9
+arama|secili+tuik,il Aydın,0.327,0.2709,-58.4
+arama|secili+tuik,il Manisa,0.3789,0.3222,16.2
+arama|secili+tuik,il İzmir,0.3708,0.3251,-17.5
+arama|secili+tuik,birim Manisa Akhisar,0.3931,,173.8
+hiyerarsik+tuik,yil 2024,0.3377,0.3005,-770.2
+hiyerarsik+tuik,yil 2022,0.5112,0.4824,-1152.0
+hiyerarsik+tuik,yil 2018,0.601,0.596,811.4
+hiyerarsik+tuik,il Aydın,0.3255,0.2688,-29.1
+hiyerarsik+tuik,il Manisa,0.3532,0.2993,49.2
+hiyerarsik+tuik,il İzmir,0.3954,0.34,-131.8
+hiyerarsik+tuik,birim Manisa Akhisar,0.3475,,184.6

@@ -1,0 +1,7 @@
+yontem,kume,n,ort_hata_kg,MAE,wMAPE
+v1set|ham|l1,aralik_ici,1703,-0.77,5.32,0.3813
+v1set|ham|l1,aralik_disi,19,-26.9,26.9,0.6876
+v1set|ort3|l1,aralik_ici,1703,-1.24,5.42,0.4006
+v1set|ort3|l1,aralik_disi,19,-24.85,26.22,0.6655
+ort3,aralik_ici,1703,0.28,5.62,0.3843
+ort3,aralik_disi,19,-20.11,21.72,0.5783

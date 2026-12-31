@@ -1,0 +1,151 @@
+kod,il,ilce,birim_id,birim_adi,grup_mu
+1104,Adana,Seyhan,G_Adana_Seyhan_Yuregir_Saricam_Cukurova,Adana Seyhan-Yuregir-Saricam-Cukurova,1
+1748,Adana,Yüreğir,G_Adana_Seyhan_Yuregir_Saricam_Cukurova,Adana Seyhan-Yuregir-Saricam-Cukurova,1
+2032,Adana,Sarıçam,G_Adana_Seyhan_Yuregir_Saricam_Cukurova,Adana Seyhan-Yuregir-Saricam-Cukurova,1
+2033,Adana,Çukurova,G_Adana_Seyhan_Yuregir_Saricam_Cukurova,Adana Seyhan-Yuregir-Saricam-Cukurova,1
+1138,Antalya,Merkez,G_Antalya_Merkez_Muratpasa_Kepez_Konyaalti_Aksu_Dosemealti_,Antalya Merkez (Muratpasa-Kepez-Konyaalti-Aksu-Dosemealti),1
+2035,Antalya,Aksu,G_Antalya_Merkez_Muratpasa_Kepez_Konyaalti_Aksu_Dosemealti_,Antalya Merkez (Muratpasa-Kepez-Konyaalti-Aksu-Dosemealti),1
+2036,Antalya,Döşemealtı,G_Antalya_Merkez_Muratpasa_Kepez_Konyaalti_Aksu_Dosemealti_,Antalya Merkez (Muratpasa-Kepez-Konyaalti-Aksu-Dosemealti),1
+2037,Antalya,Kepez,G_Antalya_Merkez_Muratpasa_Kepez_Konyaalti_Aksu_Dosemealti_,Antalya Merkez (Muratpasa-Kepez-Konyaalti-Aksu-Dosemealti),1
+2038,Antalya,Konyaaltı,G_Antalya_Merkez_Muratpasa_Kepez_Konyaalti_Aksu_Dosemealti_,Antalya Merkez (Muratpasa-Kepez-Konyaalti-Aksu-Dosemealti),1
+2039,Antalya,Muratpaşa,G_Antalya_Merkez_Muratpasa_Kepez_Konyaalti_Aksu_Dosemealti_,Antalya Merkez (Muratpasa-Kepez-Konyaalti-Aksu-Dosemealti),1
+1159,Aydın,Merkez,G_Aydin_Merkez_Efeler,Aydin Merkez-Efeler,1
+2076,Aydın,Efeler,G_Aydin_Merkez_Efeler,Aydin Merkez-Efeler,1
+1271,Denizli,Merkez,G_Denizli_Merkez_Pamukkale,Denizli Merkez-Pamukkale,1
+1871,Denizli,Pamukkale,G_Denizli_Merkez_Pamukkale,Denizli Merkez-Pamukkale,1
+2079,Denizli,Merkezefendi,G_Denizli_Merkez_Pamukkale,Denizli Merkez-Pamukkale,1
+1383,Hatay,Merkez,G_Hatay_Antakya_Iskenderun,Hatay Antakya-Iskenderun,1
+1413,Hatay,İskenderun,G_Hatay_Antakya_Iskenderun,Hatay Antakya-Iskenderun,1
+2080,Hatay,Antakya,G_Hatay_Antakya_Iskenderun,Hatay Antakya-Iskenderun,1
+2081,Hatay,Arsuz,G_Hatay_Antakya_Iskenderun,Hatay Antakya-Iskenderun,1
+2082,Hatay,Defne,G_Hatay_Antakya_Iskenderun,Hatay Antakya-Iskenderun,1
+2083,Hatay,Payas,G_Hatay_Antakya_Iskenderun,Hatay Antakya-Iskenderun,1
+1515,Kahramanmaraş,Merkez,G_Kahramanmaras_Merkez,Kahramanmaras Merkez,1
+2084,Kahramanmaraş,Dulkadiroğlu,G_Kahramanmaras_Merkez,Kahramanmaras Merkez,1
+2085,Kahramanmaraş,Onikişubat,G_Kahramanmaras_Merkez,Kahramanmaras Merkez,1
+1513,Manisa,Merkez,G_Manisa_Merkez_Sehzadeler_Yunusemre_,Manisa Merkez (Sehzadeler-Yunusemre),1
+2086,Manisa,Şehzadeler,G_Manisa_Merkez_Sehzadeler_Yunusemre_,Manisa Merkez (Sehzadeler-Yunusemre),1
+2087,Manisa,Yunusemre,G_Manisa_Merkez_Sehzadeler_Yunusemre_,Manisa Merkez (Sehzadeler-Yunusemre),1
+1402,Mersin,Merkez,G_Mersin_Merkez_Akdeniz_Mezitli_Toroslar_Yenisehir_,Mersin Merkez (Akdeniz-Mezitli-Toroslar-Yenisehir),1
+2064,Mersin,Akdeniz,G_Mersin_Merkez_Akdeniz_Mezitli_Toroslar_Yenisehir_,Mersin Merkez (Akdeniz-Mezitli-Toroslar-Yenisehir),1
+2065,Mersin,Mezitli,G_Mersin_Merkez_Akdeniz_Mezitli_Toroslar_Yenisehir_,Mersin Merkez (Akdeniz-Mezitli-Toroslar-Yenisehir),1
+2066,Mersin,Toroslar,G_Mersin_Merkez_Akdeniz_Mezitli_Toroslar_Yenisehir_,Mersin Merkez (Akdeniz-Mezitli-Toroslar-Yenisehir),1
+2067,Mersin,Yenişehir,G_Mersin_Merkez_Akdeniz_Mezitli_Toroslar_Yenisehir_,Mersin Merkez (Akdeniz-Mezitli-Toroslar-Yenisehir),1
+1331,Muğla,Fethiye,G_Mugla_Mentese_Fethiye,Mugla Mentese-Fethiye,1
+1532,Muğla,Merkez,G_Mugla_Mentese_Fethiye,Mugla Mentese-Fethiye,1
+2089,Muğla,Menteşe,G_Mugla_Mentese_Fethiye,Mugla Mentese-Fethiye,1
+2090,Muğla,Seydikemer,G_Mugla_Mentese_Fethiye,Mugla Mentese-Fethiye,1
+1118,Manisa,Akhisar,K1118,Manisa Akhisar,0
+1126,Antalya,Alanya,K1126,Antalya Alanya,0
+1128,İzmir,Aliağa,K1128,İzmir Aliağa,0
+1131,Hatay,Altınözü,K1131,Hatay Altınözü,0
+1136,Kahramanmaraş,Andırın,K1136,Kahramanmaraş Andırın,0
+1160,Çanakkale,Ayvacık,K1160,Çanakkale Ayvacık,0
+1161,Balıkesir,Ayvalık,K1161,Balıkesir Ayvalık,0
+1171,Balıkesir,Bandırma,K1171,Balıkesir Bandırma,0
+1178,İzmir,Bayındır,K1178,İzmir Bayındır,0
+1180,Çanakkale,Bayramiç,K1180,Çanakkale Bayramiç,0
+1181,İzmir,Bergama,K1181,İzmir Bergama,0
+1197,Muğla,Bodrum,K1197,Muğla Bodrum,0
+1206,Aydın,Bozdoğan,K1206,Aydın Bozdoğan,0
+1214,Denizli,Buldan,K1214,Denizli Buldan,0
+1216,Balıkesir,Burhaniye,K1216,Balıkesir Burhaniye,0
+1219,Adana,Ceyhan,K1219,Adana Ceyhan,0
+1230,Çanakkale,Merkez,K1230,Çanakkale Merkez,0
+1256,Aydın,Çine,K1256,Aydın Çine,0
+1280,İzmir,Dikili,K1280,İzmir Dikili,0
+1289,Hatay,Dörtyol,K1289,Hatay Dörtyol,0
+1293,Çanakkale,Eceabat,K1293,Çanakkale Eceabat,0
+1294,Balıkesir,Edremit,K1294,Balıkesir Edremit,0
+1310,Balıkesir,Erdek,K1310,Balıkesir Erdek,0
+1311,Mersin,Erdemli,K1311,Mersin Erdemli,0
+1326,Çanakkale,Ezine,K1326,Çanakkale Ezine,0
+1337,Antalya,Gazipaşa,K1337,Antalya Gazipaşa,0
+1343,Bursa,Gemlik,K1343,Bursa Gemlik,0
+1348,Aydın,Germencik,K1348,Aydın Germencik,0
+1366,Mersin,Gülnar,K1366,Mersin Gülnar,0
+1371,Denizli,Güney,K1371,Denizli Güney,0
+1382,Hatay,Hassa,K1382,Hatay Hassa,0
+1384,Balıkesir,Havran,K1384,Balıkesir Havran,0
+1408,Çanakkale,Gökçeada,K1408,Çanakkale Gökçeada,0
+1415,Gaziantep,İslahiye,K1415,Gaziantep İslahiye,0
+1420,Bursa,İznik,K1420,Bursa İznik,0
+1423,Osmaniye,Kadirli,K1423,Osmaniye Kadirli,0
+1426,Denizli,Kale,K1426,Denizli Kale,0
+1432,İzmir,Karaburun,K1432,İzmir Karaburun,0
+1434,Bursa,Karacabey,K1434,Bursa Karacabey,0
+1435,Aydın,Karacasu,K1435,Aydın Karacasu,0
+1437,Adana,Karaisalı,K1437,Adana Karaisalı,0
+1451,Antalya,Kaş,K1451,Antalya Kaş,0
+1461,İzmir,Kemalpaşa,K1461,İzmir Kemalpaşa,0
+1468,Hatay,Kırıkhan,K1468,Hatay Kırıkhan,0
+1470,Manisa,Kırkağaç,K1470,Manisa Kırkağaç,0
+1476,Kilis,Merkez,K1476,Kilis Merkez,0
+1477,İzmir,Kiraz,K1477,İzmir Kiraz,0
+1479,Aydın,Koçarlı,K1479,Aydın Koçarlı,0
+1486,Adana,Kozan,K1486,Adana Kozan,0
+1488,Muğla,Köyceğiz,K1488,Muğla Köyceğiz,0
+1492,Antalya,Kumluca,K1492,Antalya Kumluca,0
+1497,Aydın,Kuşadası,K1497,Aydın Kuşadası,0
+1498,Aydın,Kuyucak,K1498,Aydın Kuyucak,0
+1512,Antalya,Manavgat,K1512,Antalya Manavgat,0
+1521,İzmir,Menemen,K1521,İzmir Menemen,0
+1528,Muğla,Milas,K1528,Muğla Milas,0
+1530,Bursa,Mudanya,K1530,Bursa Mudanya,0
+1536,Mersin,Mut,K1536,Mersin Mut,0
+1542,Aydın,Nazilli,K1542,Aydın Nazilli,0
+1546,Gaziantep,Nizip,K1546,Gaziantep Nizip,0
+1549,Gaziantep,Oğuzeli,K1549,Gaziantep Oğuzeli,0
+1554,Bursa,Orhangazi,K1554,Bursa Orhangazi,0
+1560,Osmaniye,Merkez,K1560,Osmaniye Merkez,0
+1563,İzmir,Ödemiş,K1563,İzmir Ödemiş,0
+1570,Kahramanmaraş,Pazarcık,K1570,Kahramanmaraş Pazarcık,0
+1585,Hatay,Reyhanlı,K1585,Hatay Reyhanlı,0
+1590,Manisa,Salihli,K1590,Manisa Salihli,0
+1591,Hatay,Samandağ,K1591,Hatay Samandağ,0
+1597,Denizli,Sarayköy,K1597,Denizli Sarayköy,0
+1606,Manisa,Saruhanlı,K1606,Manisa Saruhanlı,0
+1611,İzmir,Seferihisar,K1611,İzmir Seferihisar,0
+1612,İzmir,Selçuk,K1612,İzmir Selçuk,0
+1616,Antalya,Serik,K1616,Antalya Serik,0
+1621,Mersin,Silifke,K1621,Mersin Silifke,0
+1634,Manisa,Soma,K1634,Manisa Soma,0
+1637,Aydın,Söke,K1637,Aydın Söke,0
+1640,Aydın,Sultanhisar,K1640,Aydın Sultanhisar,0
+1652,Tekirdağ,Şarköy,K1652,Tekirdağ Şarköy,0
+1665,Mersin,Tarsus,K1665,Mersin Tarsus,0
+1670,Denizli,Tavas,K1670,Denizli Tavas,0
+1677,İzmir,Tire,K1677,İzmir Tire,0
+1682,İzmir,Torbalı,K1682,İzmir Torbalı,0
+1694,Kahramanmaraş,Türkoğlu,K1694,Kahramanmaraş Türkoğlu,0
+1695,Muğla,Ula,K1695,Muğla Ula,0
+1703,İzmir,Urla,K1703,İzmir Urla,0
+1719,Muğla,Yatağan,K1719,Muğla Yatağan,0
+1721,Hatay,Yayladağı,K1721,Hatay Yayladağı,0
+1724,Aydın,Yenipazar,K1724,Aydın Yenipazar,0
+1734,Adana,Yumurtalık,K1734,Adana Yumurtalık,0
+1742,Muğla,Dalaman,K1742,Muğla Dalaman,0
+1743,Osmaniye,Düziçi,K1743,Osmaniye Düziçi,0
+1769,Denizli,Babadağ,K1769,Denizli Babadağ,0
+1776,İzmir,Beydağ,K1776,İzmir Beydağ,0
+1792,Hatay,Erzin,K1792,Hatay Erzin,0
+1806,Adana,İmamoğlu,K1806,Adana İmamoğlu,0
+1807,Aydın,İncirliova,K1807,Aydın İncirliova,0
+1826,İzmir,Menderes,K1826,İzmir Menderes,0
+1829,Bursa,Nilüfer,K1829,Bursa Nilüfer,0
+1832,Bursa,Osmangazi,K1832,Bursa Osmangazi,0
+1841,Gaziantep,Şahinbey,K1841,Gaziantep Şahinbey,0
+1844,Gaziantep,Şehitkamil,K1844,Gaziantep Şehitkamil,0
+1887,Hatay,Belen,K1887,Hatay Belen,0
+1888,Denizli,Beyağaç,K1888,Denizli Beyağaç,0
+1928,Balıkesir,Gömeç,K1928,Balıkesir Gömeç,0
+1956,Gaziantep,Karkamış,K1956,Gaziantep Karkamış,0
+1957,Aydın,Karpuzlu,K1957,Aydın Karpuzlu,0
+1965,Manisa,Köprübaşı,K1965,Manisa Köprübaşı,0
+1968,Aydın,Köşk,K1968,Aydın Köşk,0
+2000,Aydın,Didim,K2000,Aydın Didim,0
+2023,Kilis,Elbeyli,K2023,Kilis Elbeyli,0
+2024,Kilis,Musabeyli,K2024,Kilis Musabeyli,0
+2025,Kilis,Polateli,K2025,Kilis Polateli,0
+2028,Osmaniye,Sumbas,K2028,Osmaniye Sumbas,0
+2029,Osmaniye,Toprakkale,K2029,Osmaniye Toprakkale,0

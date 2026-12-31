@@ -1,0 +1,19 @@
+grup,ad,fark,se
+Official data,TÜİK 1st-estimate calibration,-0.02198,0.01704
+Ensembles,+ Chronos-2 with weather (50/50),-0.0076,0.0072
+Ensembles,+ Random Forest (50/50),-0.0048,0.0036
+Ensembles,"+ Chronos-2, no weather (50/50)",-0.0025,0.0083
+Features,Drop calendar year,-0.00064,0.00142
+Features,Neighbour-unit lags,0.00036,0.00191
+Features,Long-run unit traits,0.0011,0.0014
+Features,15-feature core set,0.0012000000000000344,
+Features,GDD-based flowering window,0.0015000000000000013,
+Features,Landsat olive-mask indices,0.0023000000000000242,
+Training,Tree-count sample weights,0.00217,0.0065
+Training,Extreme-year sample weights,0.012700000000000045,
+Training,Pseudo-Huber loss ($\delta=2$),0.014200000000000046,
+Training,Ratio target (yield / 3-yr mean),0.016400311937553286,0.011139300940186512
+Structure,Hierarchical provincial Ridge,0.0171,0.0079
+Structure,LightGBM (untuned),0.02235,0.00788
+Structure,SVR after Ramos et al. (2025),0.05758457546335326,0.01810143521409193
+Structure,Neural network (embeddings + MLP),0.08414063195512503,0.022932011175898496

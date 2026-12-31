@@ -1,0 +1,8 @@
+kesim,duzey,yontem,RMSE,MAE,R2,wMAPE_havuz,wMAPE_yil_ort
+-1,birim,ort3,8.089,6.15,0.02,0.4107,0.3908
+-1,il,ort3,6.115,4.684,0.094,0.3526,0.3197
+-1,birim,arama|secili,7.496,5.53,0.158,0.4059,0.3565
+-1,il,arama|secili,5.734,4.306,0.203,0.3496,0.2907
+-1,birim,hiyerarsik,7.773,5.754,0.095,0.4221,0.3736
+-1,il,hiyerarsik,6.054,4.538,0.112,0.3725,0.3161
+-1,birim,hiyerarsik - arama|secili,,,,0.0088,0.0171

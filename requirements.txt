@@ -1,0 +1,16 @@
+# Python 3.13; model kutuphaneleri sabit (dogrulama sonuclari surume duyarli)
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+xgboost==3.4.1
+scipy==1.18.1
+joblib==1.6.0
+shap
+requests
+xarray
+netCDF4
+rasterio
+pyproj
+pytest
+openpyxl
+xlrd

@@ -1,0 +1,11 @@
+hip,ozellik,donem,n,rho,p_tek
+H1,mart_don_an,test 1983-2004,22,0.05,0.418
+H1,mart_don_an,kesif 2005-2025,21,0.57,0.003
+H2,mart_t_an,test 1983-2004,22,0.01,0.511
+H2,mart_t_an,kesif 2005-2025,21,-0.45,0.02
+H3,sonb_tmin_an,test 1983-2004,22,-0.12,0.291
+H3,sonb_tmin_an,kesif 2005-2025,21,-0.37,0.049
+H4,oyaz_sicak35_an,test 1983-2004,22,0.05,0.414
+H4,oyaz_sicak35_an,kesif 2005-2025,21,0.31,0.083
+H5,cicek_sicak30_an,test 1983-2004,22,0.15,0.746
+H5,cicek_sicak30_an,kesif 2005-2025,21,-0.36,0.055

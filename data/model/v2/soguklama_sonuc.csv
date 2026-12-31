@@ -1,0 +1,15 @@
+analiz,deger,p,n,yil_pozitif,yil_negatif
+egilim_17il,-93.9,0.0003,45,,
+birim_sapma_tum,0.059,0.0028,2575,12.0,9.0
+birim_sapma_var_yili,-0.013,0.6441,1270,10.0,10.0
+birim_sapma_yok_yili,0.117,0.0,1305,18.0,3.0
+esik_alti_fark_tum,-0.006,,545,,
+esik_alti_fark_var_yili,0.004,,299,,
+esik_alti_fark_yok_yili,-0.018,,246,,
+model_artigi_tum,0.0,0.9931,1721,8.0,6.0
+model_artigi_var_yili,-0.061,0.0697,871,7.0,7.0
+model_artigi_yok_yili,0.054,0.1159,850,8.0,6.0
+birimler_arasi_egilim,0.098,0.2844,122,,
+ulusal_1983_2003,-0.132,0.567,21,,
+ulusal_2004_2024,0.084,0.716,21,,
+ulusal_1983_2024,-0.018,0.9096,42,,

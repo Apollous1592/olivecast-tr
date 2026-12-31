@@ -1,0 +1,7 @@
+*.gz binary
+*.zip binary
+# Preserve the exact source bytes recorded in the prepared snapshot's SHA-256 checks.
+src/veri_hazirla.py -text
+config/veri_hazirlama.json -text
+data/points/zeytin_il17_noktalar.csv -text
+data/il17/olive_birim_panel_il17.csv -text

@@ -1,0 +1,28 @@
+{
+  "hazirlandi_utc": "2026-10-12T17:46:59.834375+00:00",
+  "bugun": "2026-10-12",
+  "kaynak_db": "data/olivecast_tum_veriler.sqlite",
+  "kaynak_dosya_sayisi": 1651,
+  "son_aktarim_utc": "2026-10-12T17:45:22.264941+00:00",
+  "ayar_sha256": "2e4a7f3ac8496dbe8d468850e83691897eb91c56fc9415ab4e3d44f766348463",
+  "kod_sha256": "83e2eee21f81ae2b343342fa1109d8d5962b126243809bdad547a8909c7e8a35",
+  "hedef_satir": 2952,
+  "gecmis_hedef": 2698,
+  "eksik_gecmis_hedef": 8,
+  "gelecek_hedef": 246,
+  "ozellik_satir": 8856,
+  "polen_satir": 4674,
+  "model_egitildi": false,
+  "vintage_dogrulandi": false,
+  "notlar": [
+    "Static and satellite center samples quarantined.",
+    "Partial sources are flagged, not zero filled.",
+    "NASA PAR unit unverified.",
+    "Historical release vintages and TUIK release dates unavailable."
+  ],
+  "input_sha256": {
+    "data\\points\\zeytin_il17_noktalar.csv": "0ab0c862f0e394f5ae12909569eecfe1ee003d7bfb78fe8e35a55e1b6336f824",
+    "data\\il17\\olive_birim_panel_il17.csv": "671ec3de6cdac1082d398e7d2e0bbe31e2c052646d0a730cfedec5cd56cf648b",
+    "data\\weather\\nasa_power_gunluk.csv.gz": "7186e8af298c94be4b10adb4eff99b41a84000a588ff73c29816cf6aac2c3df0"
+  }
+}

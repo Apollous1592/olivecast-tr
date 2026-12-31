@@ -1,0 +1,8 @@
+kume,tur,birim_yil_payi,mutlak_hata_payi
+tum,kayit (agac),0.09,0.079
+tum,tarimsal (verim),0.67,0.795
+tum,normal,0.24,0.125
+en_hatali_20,kayit (agac),0.15,0.139
+en_hatali_20,tarimsal (verim),0.85,0.861
+en_hatali_20,normal,0.0,0.0
+en_hatali_20,toplam hata icindeki pay,0.012,0.146

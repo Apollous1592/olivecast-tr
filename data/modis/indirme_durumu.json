@@ -1,0 +1,19 @@
+{
+  "urunler": [
+    "nem",
+    "lst"
+  ],
+  "hata": 0,
+  "indirilen": 1230,
+  "guncelleme": "2026-12-28T14:35",
+  "aylik_satir": 35301,
+  "sutunlar": [
+    "birim_id",
+    "yil",
+    "ay",
+    "lst_gunduz_C",
+    "lst_gece_C",
+    "nem_indeksi_zeytin",
+    "nem_indeksi_medyan"
+  ]
+}

@@ -1,0 +1,80 @@
+# Not: data/model, data/weather, data/ndvi, data/modis, data/indices, data/terraclimate ve docs/harita gunluk is
+# akisinin (.github/workflows/hava_verisi.yml) ciktisidir ve bilerek izlenir; buraya eklenirse is akisi calismaz.
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# Gizli bilgiler
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*service_account*.json
+*client_secret*.json
+secrets/
+
+# Yerel indirme onbellekleri
+veri/
+veri_hava/
+veri_ndvi/
+veri_terraclimate/
+data/external/
+
+# Veri arsivleri ve yerel veritabanlari
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db
+!data/processed/olive_medas.sqlite
+sql/olivecast_tum_veriler_postgresql.sql.gz
+
+# Yeniden dagitilmayan ucuncu taraf icerik
+# FAO GAUL ilce kod/ad/koordinatlari tasiyan ham Earth Engine tablolari (turevi: data/processed/uydu_zeytinlik_aylik.csv.gz)
+data/raw/earth_engine/*.csv
+# Tez ve makale tam metinleri
+docs/kaynaklar/*.pdf
+
+# Ham geoBoundaries sinirlari (src/harita_sinirlar.py girdisi; indirme adresi dosyada)
+data/geo/adm1.geojson
+data/geo/adm2.geojson
+
+# CMIP6 (CCKP) gecici netCDF; yalniz nokta anomalileri (anomali_birim.csv) repoda
+data/raw/cckp_cmip6/*.nc
+
+# Form ve ofis belgeleri (kisisel veri tasiyabilir)
+*.docx
+*.pptx
+
+# LaTeX derleme ciktilari
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.synctex.gz
+*.toc
+
+# Isletim sistemi, editor, yerel araclar
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.idea/
+.vscode/
+tools/
+github_sync/

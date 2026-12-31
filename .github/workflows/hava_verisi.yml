@@ -1,0 +1,203 @@
+name: Veri ve tahmin guncelle
+
+# Her gun: 16 gunluk hava tahmini, (ayda bir) ECMWF mevsimsel tahmini, iklim indeksleri, MODIS NDVI,
+# kota elverdikce ERA5-Land/ERA5 gecmisi; haftada bir NASA POWER. Sonunda model tahmini yenilenir.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '20 4 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/hava_verisi.yml'
+      - 'src/*.py'
+      - 'data/points/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hava-verisi
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      # kuyrukta bekleyen calisma tetikleyen eski commit'ten degil, guncel main'den baslasin
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Paketler
+        run: pip install pandas==3.0.5 numpy==2.5.3 scikit-learn==1.9.1 xgboost==3.4.1 scipy==1.18.1 joblib==1.6.0 requests pytest openpyxl xlrd  # surumler sabit: dogrulama ortama duyarli (Yontem 9)
+
+      - name: NASA POWER (eksikse tam, pazartesi ve elle tetiklemede artimli; 352 birim)
+        timeout-minutes: 40
+        continue-on-error: true
+        run: |
+          N=data/points/zeytin_tum_noktalar.csv
+          if [ ! -d data/weather/nasa_power_gunluk ]; then
+            python src/nasa_power_indir.py --noktalar $N --isci 4
+            python src/nasa_power_ek_indir.py --noktalar $N --isci 4
+          elif [ "$(date -u +%u)" = 1 ] || [ "${{ github.event_name }}" = workflow_dispatch ]; then
+            python src/nasa_power_indir.py --noktalar $N --yeni-birimler --isci 4
+            python src/nasa_power_indir.py --noktalar $N --guncelle --isci 4
+            python src/nasa_power_ek_indir.py --noktalar $N --yeni-birimler --isci 4
+            python src/nasa_power_ek_indir.py --noktalar $N --guncelle --isci 4
+          fi
+
+      - name: TerraClimate + SPEI (yilda bir yeni yil; ocak-mart arasi pazartesi dene)
+        timeout-minutes: 20
+        continue-on-error: true
+        run: |
+          if [ ! -s data/terraclimate/terraclimate_aylik.csv ] || { [ "$(date -u +%u)" = 1 ] && [ "$(date -u +%m)" -le 3 ]; }; then
+            pip install xarray netCDF4 scipy
+            python src/terraclimate_indir.py --noktalar data/points/zeytin_tum_noktalar.csv
+          fi
+
+      - name: Iklim indeksleri (NAO, EA, EA/WR, ENSO)
+        timeout-minutes: 5
+        continue-on-error: true
+        run: python src/iklim_indeks_indir.py
+
+      - name: Open-Meteo onbellegini getir
+        uses: actions/cache/restore@v4
+        with:
+          path: src/veri_hava/ham
+          key: openmeteo-ham-${{ github.run_id }}
+          restore-keys: openmeteo-ham-
+
+      # Tahminler gecmisten once: gunluk kota gecmise harcanmadan guncel tahmin alinsin
+      - name: Hava tahminleri (16 gun her gun, mevsimsel ayda bir)
+        timeout-minutes: 25
+        continue-on-error: true
+        run: |
+          TODAY=$(date -u +%F)
+          LAST=$(python -c "import json,pathlib; p=pathlib.Path('data/weather/openmeteo/tahmin_durumu.json'); print(json.loads(p.read_text()).get('forecast_date') or '' if p.exists() else '')")
+          if [ "$LAST" != "$TODAY" ]; then
+            python src/hava_veri_indir.py --noktalar data/points/zeytin_il17_noktalar.csv --sadece-tahmin
+          fi
+
+      # Gecmis yalniz indirme_durumu.json history_complete=false ise devam eder; surum degisikligi yeniden indirme
+      # tetiklemez (v2 tam indirmesi yerelden yapilip tek commit'te gelir, Yontem 3). Kismi indirme CSV yazmaz.
+      - name: ERA5-Land + ERA5 gecmisi (sabit bitis, kaldigi yerden)
+        timeout-minutes: 60
+        continue-on-error: true
+        run: |
+          COMPLETE=$(python -c "import json,pathlib; p=pathlib.Path('data/weather/openmeteo/indirme_durumu.json'); print(json.loads(p.read_text()).get('history_complete',False) if p.exists() else False)")
+          if [ "$COMPLETE" != True ]; then
+            python src/hava_veri_indir.py --noktalar data/points/zeytin_il17_noktalar.csv --sadece-gecmis --bitis 2026-10-06
+          fi
+
+      - name: Open-Meteo ham veriyi sakla
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: src/veri_hava/ham
+          key: openmeteo-ham-${{ github.run_id }}
+
+      - name: NDVI onbellegini getir
+        uses: actions/cache/restore@v4
+        with:
+          path: src/veri_ndvi/ham
+          key: ndvi-ham-${{ github.run_id }}
+          restore-keys: ndvi-ham-
+
+      - name: MODIS NDVI (serisi tam birimlerde son aylar, eksik birimlerde tum seri; gunde ~80 dk)
+        timeout-minutes: 95
+        continue-on-error: true
+        run: |
+          # tablo varsa her zaman --guncelle: serisi tam birimlerde son aylar, eksik birimlerde tum seri iner;
+          # tam mod tabloyu yalniz Actions onbelleginden yeniden yazar (onbellekte yalniz son aylar var)
+          N=data/points/zeytin_tum_noktalar.csv
+          if [ -s data/ndvi/modis_ndvi_16gun.csv ]; then
+            python src/ndvi_indir.py --noktalar $N --guncelle --isci 8 --sure-dk 80
+          else
+            python src/ndvi_indir.py --noktalar $N --isci 8 --sure-dk 80
+          fi
+
+      - name: MODIS LST + nem indeksi (pazartesi, son ~4 ay)
+        timeout-minutes: 40
+        continue-on-error: true
+        run: |
+          if [ "$(date -u +%u)" = 1 ] && [ -s data/modis/modis_ek_aylik.csv ]; then
+            python src/modis_ek_indir.py --urun nem,lst --guncelle --isci 8 --sure-dk 30
+          fi
+
+      - name: NDVI ham veriyi sakla
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: src/veri_ndvi/ham
+          key: ndvi-ham-${{ github.run_id }}
+
+      - name: Open-Meteo sonuclarini data/ altina tasi
+        if: always()
+        run: |
+          mkdir -p data/weather/openmeteo
+          # gecmis ciktilari yalniz eksiksiz indirmede (tum birimler) kopyalanir; kismi indirme mevcut dosyayi ezmez
+          GECMIS_TAM=$(python -c "import json,pathlib; p=pathlib.Path('src/veri_hava/indirme_durumu.json'); j=json.loads(p.read_text()) if p.exists() else {}; print(bool(j.get('history_complete')) and j.get('completed_units')==j.get('target_units'))")
+          for f in src/veri_hava/*.csv; do
+            [ -f "$f" ] || continue
+            case "$(basename "$f")" in
+              hava_gunluk_gecmis.csv|hava_aylik.csv|hava_nasa_karsilastirma.csv) [ "$GECMIS_TAM" = True ] || continue ;;
+            esac
+            case "$(basename "$f")" in
+              hava_aylik.csv) cp "$f" data/weather/openmeteo/ ;;
+              *) gzip -nc "$f" > "data/weather/openmeteo/$(basename "$f").gz" ;;
+            esac
+          done
+          for f in src/veri_hava/envanter_tahmin.txt src/veri_hava/tahmin_durumu.json; do
+            [ ! -f "$f" ] || cp "$f" data/weather/openmeteo/
+          done
+          if [ "$GECMIS_TAM" = True ]; then
+            for f in src/veri_hava/envanter.txt src/veri_hava/indirme_durumu.json; do
+              [ ! -f "$f" ] || cp "$f" data/weather/openmeteo/
+            done
+          fi
+
+      - name: TUIK bulten kontrolu (yeni 1./2. tahmin ya da kesin veri varsa zeytin satirini ekler)
+        timeout-minutes: 10
+        continue-on-error: true
+        run: python src/tuik_bulten_kontrol.py
+
+      - name: Sizinti testleri (kesim sonrasi veri, gecikme ufku, TUIK yayin tarihi)
+        id: testler
+        timeout-minutes: 15
+        continue-on-error: true
+        # yalniz sizinti testleri kapi gorevi gorur: uretilen dosyalari karsilastiran testler burada kosarsa, yarim
+        # kalan bir calismadan sonra model adimini kalici olarak engeller (dosyalar ancak model adimiyla duzelir)
+        run: python -m pytest tests/test_sizinti.py -q
+
+      - name: Verim tahmini (352 birimle egitim, 123 birimde dogrulama, L1 kayip; bu yil / gelecek yil)
+        if: steps.testler.outcome == 'success'
+        timeout-minutes: 75
+        continue-on-error: true
+        run: |
+          if [ "$(date -u +%u)" = 1 ] || [ ! -s data/model/dogrulama.csv ]; then
+            python src/model_tahmin.py --genis --kayip l1
+          else
+            python src/model_tahmin.py --genis --kayip l1 --sadece-tahmin
+          fi
+
+      - name: Cikti tutarlilik testleri (rapor, aciklama, harita; engellemez, uyari verir)
+        if: steps.testler.outcome == 'success'
+        timeout-minutes: 15
+        run: python -m pytest tests/ --ignore=tests/test_sizinti.py -q || echo "::warning::Cikti tutarlilik testleri basarisiz"
+
+      - name: Kaydet
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for d in data/weather data/ndvi data/indices data/model data/terraclimate data/modis data/raw/tuik_tahmin docs/harita; do [ ! -d "$d" ] || git add "$d"; done
+          if ! git diff --cached --quiet; then
+            git commit -m 'veri: gunluk guncelleme (hava, tahmin, NDVI, model)'
+            # yaris durumunda bu calismanin urettigi veri kazanir (rebase'de "theirs" = bu commit)
+            git pull --rebase -X theirs origin main
+            git push origin HEAD:main
+          fi

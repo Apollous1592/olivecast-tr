@@ -1,0 +1,167 @@
+{
+  "genis_egitim": true,
+  "dogrulama": [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "kesimler": {
+    "-2": {
+      "set": "gecikme+hava",
+      "motor": "topluluk",
+      "yil_ort_wmape": 0.3302,
+      "wmape": 0.3562,
+      "parametre": {
+        "hgb": {
+          "motor": "hgb",
+          "learning_rate": 0.03,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 40,
+          "l2_regularization": 10,
+          "max_iter": 100
+        },
+        "xgb": {
+          "motor": "xgb",
+          "learning_rate": 0.02,
+          "max_depth": 3,
+          "min_child_weight": 5.0,
+          "subsample": 1.0,
+          "colsample_bytree": 0.7,
+          "reg_lambda": 0.0,
+          "n_estimators": 150
+        }
+      },
+      "ort3_yil_ort": 0.3826
+    },
+    "-1": {
+      "set": "gecikme",
+      "motor": "topluluk",
+      "yil_ort_wmape": 0.3314,
+      "wmape": 0.3587,
+      "parametre": {
+        "hgb": {
+          "motor": "hgb",
+          "learning_rate": 0.03,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 40,
+          "l2_regularization": 10,
+          "max_iter": 100
+        },
+        "xgb": {
+          "motor": "xgb",
+          "learning_rate": 0.02,
+          "max_depth": 3,
+          "min_child_weight": 5.0,
+          "subsample": 1.0,
+          "colsample_bytree": 0.7,
+          "reg_lambda": 0.0,
+          "n_estimators": 150
+        }
+      },
+      "ort3_yil_ort": 0.3826
+    },
+    "3": {
+      "set": "gecikme+hava",
+      "motor": "topluluk",
+      "yil_ort_wmape": 0.3295,
+      "wmape": 0.3539,
+      "parametre": {
+        "hgb": {
+          "motor": "hgb",
+          "learning_rate": 0.03,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 40,
+          "l2_regularization": 10,
+          "max_iter": 100
+        },
+        "xgb": {
+          "motor": "xgb",
+          "learning_rate": 0.02,
+          "max_depth": 3,
+          "min_child_weight": 5.0,
+          "subsample": 1.0,
+          "colsample_bytree": 0.7,
+          "reg_lambda": 0.0,
+          "n_estimators": 150
+        }
+      },
+      "ort3_yil_ort": 0.3826
+    },
+    "6": {
+      "set": "gecikme+hava",
+      "motor": "xgb",
+      "yil_ort_wmape": 0.324,
+      "wmape": 0.3438,
+      "parametre": {
+        "motor": "xgb",
+        "learning_rate": 0.02,
+        "max_depth": 3,
+        "min_child_weight": 5.0,
+        "subsample": 1.0,
+        "colsample_bytree": 0.7,
+        "reg_lambda": 0.0,
+        "n_estimators": 150
+      },
+      "ort3_yil_ort": 0.3734
+    },
+    "9": {
+      "set": "gecikme+hava",
+      "motor": "xgb",
+      "yil_ort_wmape": 0.325,
+      "wmape": 0.3446,
+      "parametre": {
+        "motor": "xgb",
+        "learning_rate": 0.02,
+        "max_depth": 3,
+        "min_child_weight": 5.0,
+        "subsample": 1.0,
+        "colsample_bytree": 0.7,
+        "reg_lambda": 0.0,
+        "n_estimators": 150
+      },
+      "ort3_yil_ort": 0.3734
+    },
+    "10": {
+      "set": "gecikme+hava",
+      "motor": "xgb",
+      "yil_ort_wmape": 0.3239,
+      "wmape": 0.343,
+      "parametre": {
+        "motor": "xgb",
+        "learning_rate": 0.02,
+        "max_depth": 3,
+        "min_child_weight": 5.0,
+        "subsample": 1.0,
+        "colsample_bytree": 0.7,
+        "reg_lambda": 0.0,
+        "n_estimators": 150
+      },
+      "ort3_yil_ort": 0.3734
+    },
+    "11": {
+      "set": "gecikme+hava",
+      "motor": "xgb",
+      "yil_ort_wmape": 0.3244,
+      "wmape": 0.3441,
+      "parametre": {
+        "motor": "xgb",
+        "learning_rate": 0.02,
+        "max_depth": 3,
+        "min_child_weight": 5.0,
+        "subsample": 1.0,
+        "colsample_bytree": 0.7,
+        "reg_lambda": 0.0,
+        "n_estimators": 150
+      },
+      "ort3_yil_ort": 0.3734
+    }
+  }
+}
