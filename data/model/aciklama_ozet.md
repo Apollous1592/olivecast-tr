@@ -36,7 +36,7 @@ Türkiye (17 il) ortalaması: taban 11.0 kg/ağaç → son tahmin 24.9 kg/ağaç
 | Gaziantep | 11.1 | -1.8 | +0.6 | -0.1 | -0.2 | -0.0 | +0.0 | +7.5 | 17.1 |
 | Kahramanmaraş | 11.1 | -1.9 | +0.7 | -0.1 | -0.2 | -0.1 | +0.0 | +7.4 | 16.9 |
 
-## 2027 hasadı (tahmin tarihi 2026-12-31, model `arama|secili`)
+## 2027 hasadı (tahmin tarihi 2027-01-01, model `arama|secili`)
 
 Türkiye (17 il) ortalaması: taban 10.8 kg/ağaç → son tahmin 14.4 kg/ağaç. Katkılar topluluğun XGBoost üyesine aittir.
 
@@ -69,3 +69,7 @@ Türkiye (17 il) ortalaması: taban 10.8 kg/ağaç → son tahmin 14.4 kg/ağaç
 | Osmaniye | 10.8 | -1.8 | +1.3 | +0.0 | +0.0 | +0.0 | +0.0 | +0.0 | 8.5 |
 | Gaziantep | 10.8 | -2.7 | +1.3 | +0.0 | +0.0 | +0.0 | +0.0 | +0.0 | 7.9 |
 | Kahramanmaraş | 10.8 | -3.1 | +1.3 | +0.0 | +0.0 | +0.0 | +0.0 | +0.0 | 7.8 |
+
+## 2028
+
+Seçili model yalnız HGB; yerleşik SHAP yok.

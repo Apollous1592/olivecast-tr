@@ -1,5 +1,31 @@
 [
  {
+  "kesim":-11,
+  "model":"gecikme+hava+ndvi|ham",
+  "wmape_toplu":0.3884,
+  "yil_ort_tum":0.3615,
+  "yil_ort_2016_2022":0.3974,
+  "wmape_ton_toplu":0.42,
+  "yil_ort_ton_tum":0.422,
+  "toplam_ort_hata_pct":19.9,
+  "toplam_medyan_hata_pct":16.4,
+  "en_kotu_yil":2022,
+  "aralik_kapsama":"11\/14"
+ },
+ {
+  "kesim":-11,
+  "model":"ort3",
+  "wmape_toplu":0.4107,
+  "yil_ort_tum":0.3908,
+  "yil_ort_2016_2022":0.43,
+  "wmape_ton_toplu":0.4482,
+  "yil_ort_ton_tum":0.4553,
+  "toplam_ort_hata_pct":21.0,
+  "toplam_medyan_hata_pct":15.6,
+  "en_kotu_yil":2022,
+  "aralik_kapsama":"11\/14"
+ },
+ {
   "kesim":-1,
   "model":"arama|secili",
   "wmape_toplu":0.4149,
@@ -40,6 +66,32 @@
  },
  {
   "kesim":0,
+  "model":"ort3",
+  "wmape_toplu":0.4107,
+  "yil_ort_tum":0.3908,
+  "yil_ort_2016_2022":0.43,
+  "wmape_ton_toplu":0.4482,
+  "yil_ort_ton_tum":0.4553,
+  "toplam_ort_hata_pct":21.0,
+  "toplam_medyan_hata_pct":15.6,
+  "en_kotu_yil":2022,
+  "aralik_kapsama":"11\/14"
+ },
+ {
+  "kesim":1,
+  "model":"arama|secili",
+  "wmape_toplu":0.4149,
+  "yil_ort_tum":0.3704,
+  "yil_ort_2016_2022":0.3977,
+  "wmape_ton_toplu":0.4264,
+  "yil_ort_ton_tum":0.4182,
+  "toplam_ort_hata_pct":21.4,
+  "toplam_medyan_hata_pct":18.4,
+  "en_kotu_yil":2022,
+  "aralik_kapsama":"11\/14"
+ },
+ {
+  "kesim":1,
   "model":"ort3",
   "wmape_toplu":0.4107,
   "yil_ort_tum":0.3908,

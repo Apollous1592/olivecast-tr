@@ -149,7 +149,7 @@ Verim tahmini birim düzeyindedir; birleşik birimlerde (`*`) üretim, üye ilç
 | İzmir | Beydağ | 39.8 | 12,444 | 3,981 | 21,873 | 11,190 | 2025 | +11 |
 | İzmir | Karaburun | 20.3 | 8,611 | 2,685 | 15,214 | 5,073 | 2025 | +70 |
 
-## 2027 hasadı (tahmin tarihi: 1 Aralik (Y-1); 142 ilçe, toplam 2,347,992 t)
+## 2027 hasadı (tahmin tarihi: 1; 142 ilçe, toplam 2,347,992 t)
 
 | İl | İlçe | Verim (kg/ağaç) | Üretim tahmini (t) | Alt (t) | Üst (t) | Son üretim (t) | Yıl | Değişim % |
 |---|---|---|---|---|---|---|---|---|
@@ -295,3 +295,150 @@ Verim tahmini birim düzeyindedir; birleşik birimlerde (`*`) üretim, üye ilç
 | İzmir | Kiraz | 18.3 | 9,413 | 2,944 | 23,181 | 9,985 | 2025 | -6 |
 | İzmir | Beydağ | 23.2 | 7,242 | 2,292 | 17,776 | 11,190 | 2025 | -35 |
 | İzmir | Karaburun | 14.3 | 6,064 | 1,865 | 15,000 | 5,073 | 2025 | +20 |
+
+## 2028 hasadı (tahmin tarihi: -11; 142 ilçe, toplam 0 t)
+
+| İl | İlçe | Verim (kg/ağaç) | Üretim tahmini (t) | Alt (t) | Üst (t) | Son üretim (t) | Yıl | Değişim % |
+|---|---|---|---|---|---|---|---|---|
+| Adana | Seyhan * | 15.3 | nan | 257 | 1,986 | 887 | 2025 |  |
+| Adana | Yüreğir * | 15.3 | nan | 1,449 | 11,202 | 8,337 | 2025 |  |
+| Adana | Sarıçam * | 15.3 | nan | 1,866 | 14,421 | 8,989 | 2025 |  |
+| Adana | Çukurova * | 15.3 | nan | 723 | 5,586 | 1,450 | 2025 |  |
+| Adana | Ceyhan | 14.0 | nan | 2,261 | 17,626 | 4,111 | 2025 |  |
+| Adana | Karaisalı | 10.7 | nan | 1,539 | 12,356 | 1,595 | 2025 |  |
+| Adana | Kozan | 13.6 | nan | 2,132 | 16,617 | 3,312 | 2025 |  |
+| Adana | Yumurtalık | 13.0 | nan | 1,220 | 9,591 | 4,086 | 2025 |  |
+| Adana | İmamoğlu | 13.5 | nan | 837 | 6,530 | 3,311 | 2025 |  |
+| Antalya | Aksu * | 14.6 | nan | 819 | 6,359 | 4,096 | 2025 |  |
+| Antalya | Döşemealtı * | 14.6 | nan | 3,089 | 23,974 | 12,655 | 2025 |  |
+| Antalya | Kepez * | 14.6 | nan | 1,614 | 12,526 | 6,783 | 2025 |  |
+| Antalya | Konyaaltı * | 14.6 | nan | 80 | 617 | 296 | 2025 |  |
+| Antalya | Muratpaşa * | 14.6 | nan | 7 | 56 | 22 | 2025 |  |
+| Antalya | Alanya | 13.0 | nan | 1,344 | 10,534 | 5,740 | 2025 |  |
+| Antalya | Gazipaşa | 11.0 | nan | 1,338 | 10,788 | 6,174 | 2025 |  |
+| Antalya | Kaş | 11.9 | nan | 3,568 | 28,260 | 11,621 | 2025 |  |
+| Antalya | Kumluca | 12.8 | nan | 1,020 | 8,014 | 4,690 | 2025 |  |
+| Antalya | Manavgat | 12.3 | nan | 3,281 | 25,970 | 9,262 | 2025 |  |
+| Antalya | Serik | 15.7 | nan | 3,432 | 26,459 | 15,182 | 2025 |  |
+| Aydın | Efeler * | 18.0 | nan | 12,476 | 94,765 | 42,096 | 2025 |  |
+| Aydın | Bozdoğan | 17.1 | nan | 10,263 | 78,260 | 45,642 | 2025 |  |
+| Aydın | Çine | 17.8 | nan | 13,285 | 101,024 | 47,868 | 2025 |  |
+| Aydın | Germencik | 17.6 | nan | 7,839 | 59,661 | 28,056 | 2025 |  |
+| Aydın | Karacasu | 17.6 | nan | 8,840 | 67,545 | 35,811 | 2025 |  |
+| Aydın | Koçarlı | 15.8 | nan | 7,786 | 59,791 | 29,700 | 2025 |  |
+| Aydın | Kuşadası | 16.1 | nan | 1,975 | 15,148 | 7,005 | 2025 |  |
+| Aydın | Kuyucak | 19.2 | nan | 5,593 | 42,407 | 33,626 | 2025 |  |
+| Aydın | Nazilli | 18.1 | nan | 5,256 | 39,907 | 26,219 | 2025 |  |
+| Aydın | Söke | 17.5 | nan | 9,358 | 71,256 | 39,682 | 2025 |  |
+| Aydın | Sultanhisar | 18.0 | nan | 7,750 | 58,875 | 34,023 | 2025 |  |
+| Aydın | Yenipazar | 18.0 | nan | 3,485 | 26,469 | 10,755 | 2025 |  |
+| Aydın | İncirliova | 17.8 | nan | 3,309 | 25,156 | 10,581 | 2025 |  |
+| Aydın | Karpuzlu | 17.1 | nan | 7,036 | 53,664 | 23,260 | 2025 |  |
+| Aydın | Köşk | 18.4 | nan | 5,711 | 43,296 | 27,566 | 2025 |  |
+| Aydın | Didim | 17.2 | nan | 5,066 | 38,613 | 15,437 | 2025 |  |
+| Balıkesir | Ayvalık | 12.1 | nan | 6,308 | 49,859 | 40,175 | 2025 |  |
+| Balıkesir | Bandırma | 11.7 | nan | 1,117 | 8,899 | 6,071 | 2025 |  |
+| Balıkesir | Burhaniye | 11.9 | nan | 7,132 | 56,438 | 20,307 | 2025 |  |
+| Balıkesir | Edremit | 12.1 | nan | 10,324 | 81,598 | 43,684 | 2025 |  |
+| Balıkesir | Erdek | 11.4 | nan | 1,161 | 9,244 | 6,293 | 2025 |  |
+| Balıkesir | Havran | 11.8 | nan | 3,755 | 29,765 | 9,853 | 2025 |  |
+| Balıkesir | Gömeç | 12.1 | nan | 5,314 | 42,006 | 24,837 | 2025 |  |
+| Bursa | Gemlik | 10.6 | nan | 7,353 | 59,116 | 23,369 | 2025 |  |
+| Bursa | İznik | 10.7 | nan | 5,838 | 47,083 | 25,107 | 2025 |  |
+| Bursa | Karacabey | 8.0 | nan | 1,382 | 11,654 | 4,972 | 2025 |  |
+| Bursa | Mudanya | 8.4 | nan | 6,945 | 57,918 | 26,293 | 2025 |  |
+| Bursa | Orhangazi | 10.5 | nan | 6,565 | 52,849 | 26,825 | 2025 |  |
+| Bursa | Nilüfer | 8.4 | nan | 1,450 | 12,093 | 6,570 | 2025 |  |
+| Bursa | Osmangazi | 7.9 | nan | 1,326 | 11,200 | 3,335 | 2025 |  |
+| Denizli | Pamukkale * | 10.7 | nan | 1,054 | 8,468 | 4,548 | 2025 |  |
+| Denizli | Merkezefendi * | 10.7 | nan | 45 | 360 | 160 | 2025 |  |
+| Denizli | Buldan | 14.1 | nan | 446 | 3,472 | 1,544 | 2025 |  |
+| Denizli | Güney | 10.7 | nan | 547 | 4,397 | 2,448 | 2025 |  |
+| Denizli | Kale | 11.0 | nan | 2,461 | 19,735 | 8,940 | 2025 |  |
+| Denizli | Sarayköy | 14.7 | nan | 836 | 6,490 | 5,411 | 2025 |  |
+| Denizli | Tavas | 10.5 | nan | 379 | 3,063 | 1,342 | 2025 |  |
+| Denizli | Babadağ | 10.2 | nan | 257 | 2,084 | 946 | 2025 |  |
+| Denizli | Beyağaç | 11.5 | nan | 358 | 2,844 | 1,415 | 2025 |  |
+| Gaziantep | İslahiye | 7.5 | nan | 720 | 6,148 | 4,464 | 2025 |  |
+| Gaziantep | Nizip | 6.3 | nan | 4,582 | 40,615 | 14,381 | 2025 |  |
+| Gaziantep | Oğuzeli | 6.8 | nan | 2,904 | 25,346 | 5,164 | 2025 |  |
+| Gaziantep | Şahinbey | 6.0 | nan | 3,467 | 31,142 | 8,320 | 2025 |  |
+| Gaziantep | Şehitkamil | 7.0 | nan | 3,174 | 27,468 | 10,391 | 2025 |  |
+| Gaziantep | Karkamış | 7.4 | nan | 500 | 4,282 | 1,254 | 2025 |  |
+| Hatay | İskenderun * | 13.0 | nan | 587 | 4,617 | 1,765 | 2025 |  |
+| Hatay | Antakya * | 13.0 | nan | 6,063 | 47,669 | 17,428 | 2025 |  |
+| Hatay | Arsuz * | 13.0 | nan | 3,103 | 24,396 | 17,438 | 2025 |  |
+| Hatay | Defne * | 13.0 | nan | 2,908 | 22,859 | 14,810 | 2025 |  |
+| Hatay | Payas * | 13.0 | nan | 80 | 631 | 136 | 2025 |  |
+| Hatay | Altınözü | 12.6 | nan | 12,808 | 101,024 | 57,304 | 2025 |  |
+| Hatay | Dörtyol | 13.6 | nan | 1,395 | 10,910 | 7,752 | 2025 |  |
+| Hatay | Hassa | 14.2 | nan | 5,706 | 44,426 | 26,628 | 2025 |  |
+| Hatay | Kırıkhan | 13.2 | nan | 4,272 | 33,546 | 8,573 | 2025 |  |
+| Hatay | Reyhanlı | 12.4 | nan | 2,405 | 18,936 | 5,674 | 2025 |  |
+| Hatay | Samandağ | 13.1 | nan | 4,936 | 38,747 | 12,840 | 2025 |  |
+| Hatay | Yayladağı | 13.8 | nan | 4,945 | 38,621 | 22,976 | 2025 |  |
+| Hatay | Erzin | 14.5 | nan | 2,626 | 20,395 | 9,508 | 2025 |  |
+| Hatay | Belen | 14.1 | nan | 1,360 | 10,599 | 7,234 | 2025 |  |
+| Kahramanmaraş | Dulkadiroğlu * | 7.2 | nan | 786 | 6,773 | 1,828 | 2025 |  |
+| Kahramanmaraş | Onikişubat * | 7.2 | nan | 1,050 | 9,048 | 2,210 | 2025 |  |
+| Kahramanmaraş | Andırın | 7.8 | nan | 294 | 2,492 | 602 | 2025 |  |
+| Kahramanmaraş | Pazarcık | 7.0 | nan | 659 | 5,713 | 1,354 | 2025 |  |
+| Kahramanmaraş | Türkoğlu | 7.6 | nan | 934 | 7,952 | 2,445 | 2025 |  |
+| Kilis | Merkez | 8.5 | nan | 4,928 | 40,998 | 11,567 | 2025 |  |
+| Kilis | Elbeyli | 8.6 | nan | 958 | 7,960 | 2,471 | 2025 |  |
+| Kilis | Musabeyli | 9.2 | nan | 3,166 | 26,029 | 6,769 | 2025 |  |
+| Kilis | Polateli | 8.6 | nan | 1,597 | 13,280 | 3,694 | 2025 |  |
+| Manisa | Şehzadeler * | 13.2 | nan | 2,328 | 18,216 | 7,725 | 2025 |  |
+| Manisa | Yunusemre * | 13.2 | nan | 586 | 4,587 | 3,193 | 2025 |  |
+| Manisa | Akhisar | 11.7 | nan | 35,272 | 280,694 | 89,469 | 2025 |  |
+| Manisa | Kırkağaç | 13.5 | nan | 9,265 | 72,503 | 27,446 | 2025 |  |
+| Manisa | Salihli | 11.1 | nan | 9,988 | 80,032 | 28,784 | 2025 |  |
+| Manisa | Saruhanlı | 12.9 | nan | 14,538 | 114,026 | 59,542 | 2025 |  |
+| Manisa | Soma | 11.7 | nan | 3,720 | 29,618 | 7,485 | 2025 |  |
+| Manisa | Köprübaşı | 13.3 | nan | 12,251 | 96,113 | 63,861 | 2025 |  |
+| Mersin | Akdeniz * | 15.5 | nan | 197 | 1,517 | 1,102 | 2025 |  |
+| Mersin | Mezitli * | 15.5 | nan | 263 | 2,027 | 771 | 2025 |  |
+| Mersin | Toroslar * | 15.5 | nan | 678 | 5,220 | 1,941 | 2025 |  |
+| Mersin | Yenişehir * | 15.5 | nan | 234 | 1,799 | 657 | 2025 |  |
+| Mersin | Erdemli | 18.4 | nan | 1,748 | 13,252 | 10,264 | 2025 |  |
+| Mersin | Gülnar | 16.3 | nan | 1,689 | 12,938 | 6,442 | 2025 |  |
+| Mersin | Mut | 15.8 | nan | 31,827 | 244,367 | 115,939 | 2025 |  |
+| Mersin | Silifke | 15.4 | nan | 5,431 | 41,808 | 12,532 | 2025 |  |
+| Mersin | Tarsus | 19.7 | nan | 12,451 | 93,913 | 64,784 | 2025 |  |
+| Muğla | Fethiye * | 16.2 | nan | 6,073 | 46,546 | 24,276 | 2025 |  |
+| Muğla | Menteşe * | 16.2 | nan | 5,399 | 41,386 | 23,801 | 2025 |  |
+| Muğla | Seydikemer * | 16.2 | nan | 2,989 | 22,908 | 17,516 | 2025 |  |
+| Muğla | Bodrum | 15.5 | nan | 7,112 | 54,716 | 13,842 | 2025 |  |
+| Muğla | Köyceğiz | 18.1 | nan | 1,592 | 12,122 | 5,705 | 2025 |  |
+| Muğla | Milas | 15.7 | nan | 31,380 | 241,220 | 30,428 | 2025 |  |
+| Muğla | Ula | 15.4 | nan | 1,083 | 8,365 | 5,295 | 2025 |  |
+| Muğla | Yatağan | 15.4 | nan | 6,133 | 47,206 | 26,759 | 2025 |  |
+| Muğla | Dalaman | 15.4 | nan | 4,680 | 36,021 | 16,492 | 2025 |  |
+| Osmaniye | Kadirli | 10.9 | nan | 2,711 | 21,700 | 1,880 | 2025 |  |
+| Osmaniye | Merkez | 8.7 | nan | 5,274 | 43,859 | 16,703 | 2025 |  |
+| Osmaniye | Düziçi | 7.4 | nan | 2,156 | 18,533 | 3,021 | 2025 |  |
+| Osmaniye | Sumbas | 9.8 | nan | 733 | 5,964 | 2,287 | 2025 |  |
+| Osmaniye | Toprakkale | 8.7 | nan | 1,194 | 9,931 | 4,151 | 2025 |  |
+| Tekirdağ | Şarköy | 10.2 | nan | 2,752 | 22,247 | 4,988 | 2025 |  |
+| Çanakkale | Ayvacık | 16.6 | nan | 9,006 | 68,864 | 34,234 | 2025 |  |
+| Çanakkale | Bayramiç | 17.0 | nan | 2,558 | 19,526 | 8,587 | 2025 |  |
+| Çanakkale | Merkez | 18.1 | nan | 1,525 | 11,580 | 5,299 | 2025 |  |
+| Çanakkale | Eceabat | 17.9 | nan | 2,778 | 21,107 | 5,046 | 2025 |  |
+| Çanakkale | Ezine | 17.5 | nan | 8,247 | 62,774 | 29,687 | 2025 |  |
+| Çanakkale | Gökçeada | 17.6 | nan | 806 | 6,139 | 2,188 | 2025 |  |
+| İzmir | Aliağa | 17.6 | nan | 3,086 | 23,483 | 8,582 | 2025 |  |
+| İzmir | Bayındır | 16.5 | nan | 16,846 | 128,875 | 61,042 | 2025 |  |
+| İzmir | Bergama | 17.4 | nan | 8,535 | 65,018 | 40,840 | 2025 |  |
+| İzmir | Dikili | 17.5 | nan | 5,861 | 44,613 | 18,290 | 2025 |  |
+| İzmir | Karaburun | 17.4 | nan | 2,157 | 16,432 | 5,073 | 2025 |  |
+| İzmir | Kemalpaşa | 17.1 | nan | 5,922 | 45,170 | 15,506 | 2025 |  |
+| İzmir | Kiraz | 17.3 | nan | 2,598 | 19,804 | 9,985 | 2025 |  |
+| İzmir | Menemen | 17.0 | nan | 2,484 | 18,978 | 9,526 | 2025 |  |
+| İzmir | Ödemiş | 18.2 | nan | 7,343 | 55,724 | 48,868 | 2025 |  |
+| İzmir | Seferihisar | 16.2 | nan | 3,864 | 29,612 | 11,855 | 2025 |  |
+| İzmir | Selçuk | 17.6 | nan | 6,326 | 48,144 | 33,777 | 2025 |  |
+| İzmir | Tire | 16.7 | nan | 5,403 | 41,295 | 18,223 | 2025 |  |
+| İzmir | Torbalı | 16.9 | nan | 8,113 | 61,922 | 51,183 | 2025 |  |
+| İzmir | Urla | 17.6 | nan | 2,690 | 20,486 | 10,574 | 2025 |  |
+| İzmir | Beydağ | 17.5 | nan | 1,608 | 12,239 | 11,190 | 2025 |  |
+| İzmir | Menderes | 16.9 | nan | 4,895 | 37,401 | 24,760 | 2025 |  |

@@ -1,0 +1,43 @@
+{
+  "secim": "arama|secili",
+  "ozellik_seti": "gecikme+senkron",
+  "hedef": "secili",
+  "kayip": "l1",
+  "genis_egitim": true,
+  "tahmin_tarihi": "2027-01-01",
+  "girdi_senaryosu": "klimatoloji",
+  "dogrulama_wmape": 0.4149,
+  "tuik_kalibrasyon_carpani": 1.0,
+  "tuik_kaynak": null,
+  "hedef_yil": 2027,
+  "kesim": 1,
+  "ozellikler": [
+    "lag1",
+    "lag2",
+    "lag3",
+    "ort3",
+    "agac_log",
+    "yil",
+    "il_kod",
+    "il_lag1",
+    "tr_lag1",
+    "lag1_ort3"
+  ],
+  "model_dosyalari": [
+    "hgb_0.joblib",
+    "xgb_1.json"
+  ],
+  "birlesim": "aritmetik ortalama",
+  "egitim_yillari": [
+    2006,
+    2025
+  ],
+  "egitim_satiri": 5806,
+  "birim_sayisi_egitim": 327,
+  "surumler": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "pandas": "3.0.5"
+  }
+}

@@ -1,9 +1,9 @@
 {
-  "tamamlandi": false,
-  "kalan_parca": 50,
+  "tamamlandi": true,
+  "kalan_parca": 0,
   "hata": 0,
   "serisi_eksik_birim": 0,
-  "guncelleme": "2026-12-31T15:39",
+  "guncelleme": "2027-01-01T13:25",
   "birim": 352,
   "son_kompozit": "2026-11-17"
 }

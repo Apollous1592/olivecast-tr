@@ -1,27 +1,10 @@
 {
-  "tarih": "2026-12-31",
+  "tarih": "2027-01-01",
   "ozet": [
     {
-      "yil": 2026,
-      "kesim": "1 Aralik",
-      "kesim_no": 12,
-      "model": "arama|secili",
-      "wmape_dogrulama": 0.401,
-      "ort3_wmape": 0.397,
-      "wmape_tuik_kalibre": 0.295,
-      "uretim_ton": 4062597,
-      "uretim_alt_ton": 3194273,
-      "uretim_ust_ton": 4355427,
-      "hava_modeli": "arama|secili",
-      "hava_modeli_wmape": 0.401,
-      "hava_modeli_uretim_ton": 4062597,
-      "tuik_kalibrasyon": "TÜİK 2. tahmin 2026-10-23: ulusal x1.755, carpan 1.779",
-      "senaryo": "gozlem + ECMWF SEAS5 2026-12 (51 uye) + klimatoloji"
-    },
-    {
       "yil": 2027,
-      "kesim": "1 Aralik (Y-1)",
-      "kesim_no": 0,
+      "kesim": 1,
+      "kesim_no": 1,
       "model": "arama|secili",
       "wmape_dogrulama": 0.415,
       "ort3_wmape": 0.411,
@@ -34,6 +17,23 @@
       "hava_modeli_uretim_ton": null,
       "tuik_kalibrasyon": "yok",
       "senaryo": "hava ozelligi yok (gecikme+senkron)"
+    },
+    {
+      "yil": 2028,
+      "kesim": -11,
+      "kesim_no": -11,
+      "model": "gecikme+hava+ndvi|ham",
+      "wmape_dogrulama": 0.388,
+      "ort3_wmape": 0.411,
+      "wmape_tuik_kalibre": null,
+      "uretim_ton": 0,
+      "uretim_alt_ton": 0,
+      "uretim_ust_ton": 0,
+      "hava_modeli": "gecikme+hava+ndvi|ham",
+      "hava_modeli_wmape": 0.388,
+      "hava_modeli_uretim_ton": 0,
+      "tuik_kalibrasyon": "yok",
+      "senaryo": "gozlem + ECMWF SEAS5 2027-01 (51 uye) + klimatoloji"
     }
   ]
 }

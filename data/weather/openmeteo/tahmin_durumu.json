@@ -1,8 +1,8 @@
 {
   "forecast_complete": true,
-  "forecast_date": "2026-12-31",
+  "forecast_date": "2027-01-01",
   "forecast_units": 123,
-  "downloaded_at": "2026-12-31T12:32:36.684542",
-  "seasonal_month": "2026-12",
+  "downloaded_at": "2027-01-01T12:53:20.104555",
+  "seasonal_month": "2027-01",
   "seasonal_available": true
 }
