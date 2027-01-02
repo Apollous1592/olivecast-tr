@@ -4,7 +4,7 @@
   "hedef": "ham",
   "kayip": "l1",
   "genis_egitim": true,
-  "tahmin_tarihi": "2027-01-01",
+  "tahmin_tarihi": "2027-01-02",
   "girdi_senaryosu": "ECMWF SEAS5 uye ortalamasi",
   "dogrulama_wmape": 0.3884,
   "tuik_kalibrasyon_carpani": 1.0,

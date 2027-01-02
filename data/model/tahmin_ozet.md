@@ -1,4 +1,4 @@
-# OliveCast-TR tahmin ozeti (2027-01-01)
+# OliveCast-TR tahmin ozeti (2027-01-02)
 
 ## Operasyonel tahmin (17 il, 123 birim)
 
